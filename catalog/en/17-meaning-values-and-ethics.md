@@ -25,7 +25,7 @@ Meaning, Values & Ethics confronts questions that efficiency and technique alone
 - **Why Included:** Draws on the parables of the Inner Chapters to interrogate perspective and judgment; the linked Chinese and English editions offer independent annotated translations.
 - **Verified Editions & Sources:**
   - [English] [Zhuangzi: The Complete Writings](https://search.worldcat.org/title/Zhuangzi-%3A-the-complete-writings/oclc/1178778870)
-  - [Chinese · Original] [庄子今注今译（上册）](https://opac.gxu.edu.cn/bookInfo_0110001629.html)
+  - [Chinese · Original] [庄子今注今译（上册）](https://book.douban.com/subject/26817459/)
 
 
 ---
@@ -45,7 +45,7 @@ Meaning, Values & Ethics confronts questions that efficiency and technique alone
 - **Why Included:** Explores how moral judgment takes shape inside relationships—filial duty, humaneness, learning, and friendship; readers can compare the Chinese commentary and English translation chapter by chapter.
 - **Verified Editions & Sources:**
   - [English] [Analects](https://hackettpublishing.com/philosophy/asian-philosophy/analects)
-  - [Chinese · Original] [论语译注](https://opac.gxu.edu.cn/bookInfo_0161000679.html)
+  - [Chinese · Original] [论语译注](https://book.douban.com/subject/4098263/)
 
 ### [A Theory of Justice: Revised Edition](https://readatlas.si/works/a-theory-of-justice/)
 
@@ -140,7 +140,7 @@ Meaning, Values & Ethics confronts questions that efficiency and technique alone
 - **Why Included:** Traces shifts in Chinese aesthetic sensibilities across bronzes, poetry, landscape painting, and literati art; pairs neatly with Dewey’s general theory of aesthetic experience.
 - **Verified Editions & Sources:**
   - [English] [The Path of Beauty: A Study of Chinese Aesthetics](https://ci.nii.ac.jp/ncid/BA07919395)
-  - [Chinese · Original] [美的历程](https://hotbook.nbt.edu.cn/nbt/?id=2014&what=detail)
+  - [Chinese · Original] [美的历程](https://book.douban.com/subject/3410718/)
 
 ### [Art as Experience](https://readatlas.si/works/art-as-experience/)
 
@@ -194,7 +194,7 @@ Meaning, Values & Ethics confronts questions that efficiency and technique alone
 - **Why Included:** Explores how moral judgment takes shape inside relationships—filial duty, humaneness, learning, and friendship; readers can compare the Chinese commentary and English translation chapter by chapter.
 - **Verified Editions & Sources:**
   - [English] [Analects](https://hackettpublishing.com/philosophy/asian-philosophy/analects)
-  - [Chinese · Original] [论语译注](https://opac.gxu.edu.cn/bookInfo_0161000679.html)
+  - [Chinese · Original] [论语译注](https://book.douban.com/subject/4098263/)
 
 ### [Zhuangzi: The Complete Writings](https://readatlas.si/works/zhuangzi/)
 
@@ -202,4 +202,4 @@ Meaning, Values & Ethics confronts questions that efficiency and technique alone
 - **Why Included:** Draws on the parables of the Inner Chapters to interrogate perspective and judgment; the linked Chinese and English editions offer independent annotated translations.
 - **Verified Editions & Sources:**
   - [English] [Zhuangzi: The Complete Writings](https://search.worldcat.org/title/Zhuangzi-%3A-the-complete-writings/oclc/1178778870)
-  - [Chinese · Original] [庄子今注今译（上册）](https://opac.gxu.edu.cn/bookInfo_0110001629.html)
+  - [Chinese · Original] [庄子今注今译（上册）](https://book.douban.com/subject/26817459/)

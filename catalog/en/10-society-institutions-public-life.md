@@ -27,7 +27,7 @@ Society, Institutions & Public Life places personal experience inside larger soc
 - **Why Included:** Follows Giddens and Sutton with classic concepts from rural China—differential mode of association and rule by ritual—to ask how social proximity shapes trust, norms, and dispute resolution.
 - **Verified Editions & Sources:**
   - [English] [From the Soil: The Foundations of Chinese Society](https://www.ucpress.edu/books/from-the-soil/paper)
-  - [Chinese · Original] [乡土中国](https://libm.nwupl.edu.cn/bookInfo_01h0035339.html)
+  - [Chinese · Original] [乡土中国](https://book.douban.com/subject/1795079/)
 
 
 ---
@@ -48,8 +48,8 @@ Society, Institutions & Public Life places personal experience inside larger soc
 - **Verified Editions & Sources:**
   - [English] [Merits and Demerits of Political Systems in Dynastic China](https://jp.tfswufe.edu.cn/opac/book/b285224d10a173cf8a019b102ac7fa4f) (Bilingual Chinese-English ed.)
   - [English] [Traditional Government in Imperial China](https://cup.columbia.edu/book/traditional-government-in-imperial-china/9789622012547/)
-  - [Chinese · Original] [中国历代政治得失（汉英对照）](https://jp.tfswufe.edu.cn/opac/book/b285224d10a173cf8a019b102ac7fa4f)
-  - [Chinese · Original] [中国历代政治得失](https://opac.lib.uibe.edu.cn/opac/book/8123f9b6c4574b8e663632d4c73c268e)
+  - [Chinese · Original] [中国历代政治得失（汉英对照）](https://book.douban.com/subject/35412654/)
+  - [Chinese · Original] [中国历代政治得失](https://book.douban.com/subject/1003479/)
 
 
 ---

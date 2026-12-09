@@ -69,7 +69,7 @@ Wealth, Economics & Resources examines how resources are produced, allocated, an
 - **Authors:** Darrell Mullis, Judith Orloff · **Depth:** Application
 - **Why Included:** Pairs well with Financial Intelligence by walking readers through running a lemonade stand, letting them record inventory, credit sales, and expenses themselves to verify how every transaction updates the statements.
 - **Verified Editions & Sources:**
-  - [English] [The Accounting Game: Basic Accounting Fresh from the Lemonade Stand](https://www.sourcebooks.com/9781402211867-the-accounting-game-tp.html)
+  - [English] [The Accounting Game: Basic Accounting Fresh from the Lemonade Stand](https://books.google.com/books?vid=ISBN9781402211867)
 
 
 ---
@@ -95,7 +95,7 @@ Wealth, Economics & Resources examines how resources are produced, allocated, an
 - **Why Included:** Connects core insurance principles—risk pooling, adverse selection, and moral hazard—with behavioral findings on why people misjudge low-probability, high-impact risks.
 - **Regional Scope:** Covers universal insurance principles with primarily U.S. market examples.
 - **Verified Editions & Sources:**
-  - [English] [Insurance and Behavioral Economics: Improving Decisions in the Most Misunderstood Industry](https://www.cambridge.org/core/product/identifier/9781139050319/type/book)
+  - [English] [Insurance and Behavioral Economics: Improving Decisions in the Most Misunderstood Industry](https://www.cambridge.org/core/books/insurance-and-behavioral-economics/01C51CD5EB48B09AD88DAA8DCE407F45)
 
 
 ---

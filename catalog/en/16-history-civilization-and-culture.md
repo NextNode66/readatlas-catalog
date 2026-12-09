@@ -40,8 +40,8 @@ History, Civilization & Culture uses deep time and cross-cultural comparison to 
 - **Verified Editions & Sources:**
   - [English] [Merits and Demerits of Political Systems in Dynastic China](https://jp.tfswufe.edu.cn/opac/book/b285224d10a173cf8a019b102ac7fa4f) (Bilingual Chinese-English ed.)
   - [English] [Traditional Government in Imperial China](https://cup.columbia.edu/book/traditional-government-in-imperial-china/9789622012547/)
-  - [Chinese · Original] [中国历代政治得失（汉英对照）](https://jp.tfswufe.edu.cn/opac/book/b285224d10a173cf8a019b102ac7fa4f)
-  - [Chinese · Original] [中国历代政治得失](https://opac.lib.uibe.edu.cn/opac/book/8123f9b6c4574b8e663632d4c73c268e)
+  - [Chinese · Original] [中国历代政治得失（汉英对照）](https://book.douban.com/subject/35412654/)
+  - [Chinese · Original] [中国历代政治得失](https://book.douban.com/subject/1003479/)
 
 ### [1587, A Year of No Significance](https://readatlas.si/works/1587-a-year-of-no-significance/)
 
@@ -55,8 +55,8 @@ History, Civilization & Culture uses deep time and cross-cultural comparison to 
 - **Authors:** Xu Hong · **Depth:** Understanding
 - **Why Included:** Brings methodological questions from archaeology textbooks to Erlitou, examining how palaces, roads, and settlement layouts inform debates on early state formation.
 - **Verified Editions & Sources:**
-  - [English] [The Earliest China](https://link.springer.com/book/10.1007/978-981-16-6387-1)
-  - [Chinese · Original] [最早的中国](https://book.sciencereading.cn/shop/book/Booksimple/show.do?id=B67E2684E0A384BC5A8573C57ABFBE7D9000)
+  - [English] [The Earliest China](https://books.google.com/books?vid=ISBN9789811663864)
+  - [Chinese · Original] [最早的中国](https://book.douban.com/subject/35469793/)
 
 
 ---
@@ -96,7 +96,7 @@ History, Civilization & Culture uses deep time and cross-cultural comparison to 
 - **Why Included:** Uses differential mode of association, rule by ritual, and acquaintance society to interpret rural Chinese life—interesting to pair with Geertz’s thick description on building theory from local experience.
 - **Verified Editions & Sources:**
   - [English] [From the Soil: The Foundations of Chinese Society](https://www.ucpress.edu/books/from-the-soil/paper)
-  - [Chinese · Original] [乡土中国](https://libm.nwupl.edu.cn/bookInfo_01h0035339.html)
+  - [Chinese · Original] [乡土中国](https://book.douban.com/subject/1795079/)
 
 ### [The Interpretation of Cultures](https://readatlas.si/works/the-interpretation-of-cultures/)
 
@@ -115,8 +115,8 @@ History, Civilization & Culture uses deep time and cross-cultural comparison to 
 - **Authors:** Xu Hong · **Depth:** Understanding
 - **Why Included:** Brings methodological questions from archaeology textbooks to Erlitou, examining how palaces, roads, and settlement layouts inform debates on early state formation.
 - **Verified Editions & Sources:**
-  - [English] [The Earliest China](https://link.springer.com/book/10.1007/978-981-16-6387-1)
-  - [Chinese · Original] [最早的中国](https://book.sciencereading.cn/shop/book/Booksimple/show.do?id=B67E2684E0A384BC5A8573C57ABFBE7D9000)
+  - [English] [The Earliest China](https://books.google.com/books?vid=ISBN9789811663864)
+  - [Chinese · Original] [最早的中国](https://book.douban.com/subject/35469793/)
 
 ### [Archaeology: Theories, Methods and Practice](https://readatlas.si/works/archaeology/)
 
@@ -155,7 +155,7 @@ History, Civilization & Culture uses deep time and cross-cultural comparison to 
 - **Why Included:** Uses differential mode of association, rule by ritual, and acquaintance society to interpret rural Chinese life—interesting to pair with Geertz’s thick description on building theory from local experience.
 - **Verified Editions & Sources:**
   - [English] [From the Soil: The Foundations of Chinese Society](https://www.ucpress.edu/books/from-the-soil/paper)
-  - [Chinese · Original] [乡土中国](https://libm.nwupl.edu.cn/bookInfo_01h0035339.html)
+  - [Chinese · Original] [乡土中国](https://book.douban.com/subject/1795079/)
 
 ### [Things Fall Apart](https://readatlas.si/works/things-fall-apart/)
 
@@ -201,7 +201,7 @@ History, Civilization & Culture uses deep time and cross-cultural comparison to 
 - **Why Included:** Enters pre-seventh-century knowledge, belief, and thought worlds, showing how intellectual history weaves everyday assumptions together with canonical texts.
 - **Verified Editions & Sources:**
   - [English] [An Intellectual History of China, Volume One](https://www.degruyterbrill.com/document/isbn/9789047425076/html)
-  - [Chinese · Original] [中国思想史（第一卷）](https://opac.fzu.edu.cn/bookInfo_01h0480709.html)
+  - [Chinese · Original] [中国思想史（第一卷）](https://book.douban.com/subject/37443507/)
 
 ### [The Muqaddimah](https://readatlas.si/works/the-muqaddimah/)
 

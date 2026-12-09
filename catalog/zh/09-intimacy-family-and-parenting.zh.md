@@ -19,7 +19,7 @@
 - **作者：** Rowland S. Miller · **深度：** 理解
 - **入选理由：** 用跨学科研究梳理吸引、相互依赖、沟通、冲突和关系解体，适合读过关系类通识后，用教材区分实证结论与经验主张。
 - **版本与来源：**
-  - [中文] [亲密关系（第 8 版）](https://item.xhsd.com/items/110000104393758)
+  - [中文] [亲密关系（第 8 版）](https://book.douban.com/subject/26585065/)
   - [英文] [Intimate Relationships](https://catalog.library.tamu.edu/Record/in00004173181/Details)
 
 
@@ -32,7 +32,7 @@
 - **作者：** Stephanie Coontz · **深度：** 理解
 - **入选理由：** 为《幸福的婚姻》的伴侣互动视角增加制度史。用财产、亲属联盟、劳动分工和爱情观念的变迁解释夫妻被期待承担的角色如何改变。
 - **版本与来源：**
-  - [中文] [为爱成婚：婚姻与爱情的前世今生](https://www.dedao.cn/ebook/detail?id=VEDA2bKO27MKbRardAGJ1N4ln9BLVwgLGD08ZQyXmYqg5PpkEjxovze6DB84dpj6)
+  - [中文] [为爱成婚：婚姻与爱情的前世今生](https://book.douban.com/subject/34926212/)
   - [英文] [Marriage, a History: How Love Conquered Marriage](https://www.penguinrandomhouse.com/books/291184/marriage-a-history-by-stephanie-coontz/)
 
 ### [《幸福的婚姻》](https://readatlas.si/zh/works/the-seven-principles-for-making-marriage-work/)
@@ -40,7 +40,7 @@
 - **作者：** John Gottman、Nan Silver · **深度：** 应用
 - **入选理由：** 把伴侣互动观察整理成了解彼此、回应互动邀请和讨论长期分歧的练习，适合想用婚姻研究准备日常对话的伴侣。
 - **版本与来源：**
-  - [中文] [幸福的婚姻](https://item.xhsd.com/items/110000104377838)
+  - [中文] [幸福的婚姻](https://book.douban.com/subject/36714914/)
   - [英文] [The Seven Principles for Making Marriage Work](https://www.penguinrandomhouse.com/books/248395/the-seven-principles-for-making-marriage-work-by-john-gottman-phd-and-nan-silver/)
 
 
@@ -53,7 +53,7 @@
 - **作者：** Annette Lareau · **深度：** 深入
 - **入选理由：** 通过美国家庭的民族志材料比较不同社会阶层的养育安排和学校互动，适合理解制度为何奖励某些家庭熟悉的沟通方式，以及这种发现的情境边界。
 - **版本与来源：**
-  - [中文] [不平等的童年：阶级、种族与家庭生活（第 2 版）](https://detail.youzan.com/show/goods?alias=2oe1kgfoz0zhr&from_source=gbox_seo)
+  - [中文] [不平等的童年：阶级、种族与家庭生活（第 2 版）](https://book.douban.com/subject/27664289/)
   - [英文] [Unequal Childhoods: Class, Race, and Family Life](https://www.ucpress.edu/book/9780520271425/unequal-childhoods)
 
 ### [《金翼：中国家族制度的社会学研究》](https://readatlas.si/zh/works/the-golden-wing/)
@@ -61,7 +61,7 @@
 - **作者：** 林耀华（Lin Yueh-hwa） · **深度：** 深入
 - **入选理由：** 与《不平等的童年》的美国民族志并读，从二十世纪前半叶福建乡村家庭的兴衰观察亲属、财产、生意和地方关系的牵连。适合用具体时期和地区的材料理解家庭如何嵌入地方社会。
 - **版本与来源：**
-  - [中文] [金翼：中国家族制度的社会学研究](https://ndlsearch.ndl.go.jp/books/R100000136-I1970867909906693153)
+  - [中文] [金翼：中国家族制度的社会学研究](https://book.douban.com/subject/2988944/)
   - [英文] [The Golden Wing: A Sociological Study of Chinese Familism](https://ci.nii.ac.jp/ncid/BA13050005)
 
 
@@ -74,7 +74,7 @@
 - **作者：** John Bowlby · **深度：** 理解
 - **入选理由：** 从照护关系解释安全基地怎样支持儿童探索，并通过讲稿观察理论如何进入临床讨论。适合在接触通俗依恋类型前后回读原著。
 - **版本与来源：**
-  - [中文] [安全基地：依恋关系的起源](https://megbook.com.tw/mall/detail.jsp?proID=3087592)
+  - [中文] [安全基地：依恋关系的起源](https://book.douban.com/subject/27147203/)
   - [英文] [A Secure Base: Clinical Applications of Attachment Theory](https://www.routledge.com/A-Secure-Base-Clinical-Applications-of-Attachment-Theory/Bowlby/p/book/9780415355278)
 
 
@@ -87,7 +87,7 @@
 - **作者：** David R. Shaffer、Katherine Kipp · **深度：** 理解
 - **入选理由：** 系统呈现儿童至青少年的认知、语言和社会情绪发展，并引入常见研究方法。适合在一个发展问题上对照年龄变化、个体差异和环境影响。
 - **版本与来源：**
-  - [中文] [发展心理学：儿童与青少年](https://opac.uibe.edu.cn/opac/book/4c1f8428eb71dd9b6191881225a0bfb7)
+  - [中文] [发展心理学：儿童与青少年](https://book.douban.com/subject/26838522/)
   - [英文] [Developmental Psychology: Childhood and Adolescence](https://www.cengage.com/c/developmental-psychology-childhood-and-adolescence-9e-shaffer/9781111834524/)
 
 
@@ -100,7 +100,7 @@
 - **作者：** Maria Montessori · **深度：** 理解
 - **入选理由：** 介绍蒙台梭利对儿童早期自发学习、独立活动和环境准备的教育观点。适合家长或教师从原著理解一种教育传统，并与现代发展心理学教材并读。
 - **版本与来源：**
-  - [中文] [有吸收力的心灵](https://jp.tfswufe.edu.cn/opac/book/d0980ee3342f2d19ab6406113313b2be)
+  - [中文] [有吸收力的心灵](https://book.douban.com/subject/1214563/)
   - [英文] [The Absorbent Mind](https://us.macmillan.com/books/9780805041569/theabsorbentmind/)
   - [意大利文] [La mente del bambino](https://www.feltrinellieditore.it/opera/la-mente-del-bambino-1/)
 
@@ -114,7 +114,7 @@
 - **作者：** Virginia Satir · **深度：** 入门
 - **入选理由：** 与米纽钦对家庭边界、子系统和结构的分析并读，从萨提亚的自我价值、沟通姿态和家庭规则切入。适合用日常互动案例比较两种家庭系统取向各自关注什么。
 - **版本与来源：**
-  - [中文] [新家庭如何塑造人](https://www.sanmin.com.tw/product/index/003824284)
+  - [中文] [新家庭如何塑造人](https://book.douban.com/subject/1879497/)
   - [英文] [The New Peoplemaking](https://discover.bklynlibrary.org/item?b=12790816)
 
 ### [《家庭与家庭治疗》](https://readatlas.si/zh/works/families-and-family-therapy/)
@@ -122,5 +122,5 @@
 - **作者：** Salvador Minuchin · **深度：** 深入
 - **入选理由：** 用临床案例解释家庭子系统、边界与互动模式，展示结构式家庭治疗如何理解成员间的相互影响。适合读过家庭关系通识后比较不同家庭系统取向。
 - **版本与来源：**
-  - [中文] [家庭与家庭治疗](https://www.cp.com.cn/book/2558de63-1.html)
+  - [中文] [家庭与家庭治疗](https://book.douban.com/subject/3865964/)
   - [英文] [Families and Family Therapy](https://www.jstor.org/stable/j.ctvjz83h8)

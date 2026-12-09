@@ -40,7 +40,7 @@
 - **作者：** Laura E. Berk · **深度：** 入门
 - **入选理由：** 按生命阶段对照身体、认知和社会情绪的发展，帮助读者把童年、成年与老年纳入同一发展框架。
 - **版本与来源：**
-  - [中文] [伯克毕生发展心理学（第7版）](https://detail.youzan.com/show/goods?alias=2xlc26e8musloik)
+  - [中文] [伯克毕生发展心理学（第7版）](https://book.douban.com/subject/35623788/)
   - [英文] [Development Through the Lifespan](https://us2.sagepub.com/en-us/nam/development-through-the-lifespan/book283891)（第7版）
 
 ### [《园丁与木匠》](https://readatlas.si/zh/works/the-gardener-and-the-carpenter/)
@@ -48,7 +48,7 @@
 - **作者：** Alison Gopnik · **深度：** 理解
 - **入选理由：** 从毕生发展概览转入儿童阶段，借儿童探索、游戏和照料关系的研究，理解学习环境如何为儿童试错提供空间。
 - **版本与来源：**
-  - [中文] [园丁与木匠](https://opac.cdclib.cn/opac/book/1004160371?flag=printer&view=simple)
+  - [中文] [园丁与木匠](https://book.douban.com/subject/34481379/)
   - [英文] [The Gardener and the Carpenter: What the New Science of Child Development Tells Us About the Relationship Between Parents and Children](https://academic.macmillan.com/academictrade/9781250132253/thegardenerandthecarpenter/)
 
 
@@ -61,7 +61,7 @@
 - **作者：** Timothy D. Wilson · **深度：** 理解
 - **入选理由：** 用社会心理学研究解释内省的局限，帮助读者比较自我叙述、实际行动和他人观察能够提供什么信息。
 - **版本与来源：**
-  - [中文] [最熟悉的陌生人：自我认知和潜能发现之旅](https://hotbook.nbt.edu.cn/nbt/?id=7703&what=detail)
+  - [中文] [最熟悉的陌生人：自我认知和潜能发现之旅](https://book.douban.com/subject/25828600/)
   - [英文] [Strangers to Ourselves: Discovering the Adaptive Unconscious](https://www.jstor.org/stable/j.ctvjghvsk)
 
 ### [《擁有自我的心智：當代神經科學大師闡釋腦如何建構意識》](https://readatlas.si/zh/works/self-comes-to-mind/)
@@ -69,7 +69,7 @@
 - **作者：** Antonio Damasio · **深度：** 深入
 - **入选理由：** 在 Wilson 对自我判断的研究之外，追问自我体验如何形成，借身体状态、当下感知和自传记忆比较不同层次的自我。
 - **版本与来源：**
-  - [中文] [擁有自我的心智：當代神經科學大師闡釋腦如何建構意識](https://www.sanmin.com.tw/product/index/011821455)
+  - [中文] [擁有自我的心智：當代神經科學大師闡釋腦如何建構意識](https://book.douban.com/subject/36414366/)
   - [英文] [Self Comes to Mind: Constructing the Conscious Brain](https://www.penguinrandomhouse.com/books/196548/self-comes-to-mind-by-antonio-damasio/9780307379498)
 
 
@@ -82,7 +82,7 @@
 - **作者：** Edward L. Deci、Richard Flaste · **深度：** 理解
 - **入选理由：** 通过奖励、反馈和选择的研究进入自我决定理论，理解不同环境如何影响自主性与持续投入。
 - **版本与来源：**
-  - [中文] [内在动机：自主掌控人生的力量](https://jp.tfswufe.edu.cn/opac/book/ce0120cbdc22fe22cdc2b7cd155aa365)
+  - [中文] [内在动机：自主掌控人生的力量](https://book.douban.com/subject/35182454/)
   - [英文] [Why We Do What We Do: Understanding Self-Motivation](https://www.penguinrandomhouse.com/books/335221/why-we-do-what-we-do-by-edward-l-deci/9780140255263/)
 
 ### [《Self-Determination Theory: Basic Psychological Needs in Motivation, Development, and Wellness》](https://readatlas.si/zh/works/self-determination-theory/)
@@ -102,7 +102,7 @@
 - **作者：** Richard H. Thaler、Cass R. Sunstein · **深度：** 应用
 - **入选理由：** 用默认选项、信息呈现和选择摩擦解释环境设计如何影响行为，并提供检验不同设计及讨论其边界的实例。
 - **版本与来源：**
-  - [中文] [助推：终极版](https://read.douban.com/ebook/440829390/)
+  - [中文] [助推：终极版](https://book.douban.com/subject/36473531/)
   - [英文] [Nudge: The Final Edition](https://yalebooks.yale.edu/book/9780300262285/nudge/)
 
 
@@ -122,5 +122,5 @@
 - **作者：** Robert Plomin · **深度：** 理解
 - **入选理由：** 将智力测量的个体差异问题推进到行为遗传学，比较双生子研究与多基因评分的证据，并辨认群体统计推断的适用范围。
 - **版本与来源：**
-  - [中文] [基因蓝图](https://www.sanmin.com.tw/product/index/007632596)
+  - [中文] [基因蓝图](https://book.douban.com/subject/34974550/)
   - [英文] [Blueprint: How DNA Makes Us Who We Are](https://mitpress.mit.edu/9780262039161/blueprint/)

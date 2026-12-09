@@ -19,8 +19,8 @@
 - **作者：** N. 格里高利·曼昆 · **深度：** 入门
 - **入选理由：** 从机会成本、供求和激励入手，再学习国民收入、货币与通胀，适合建立微观行为与宏观现象的概念框架。
 - **版本与来源：**
-  - [中文] [经济学原理：微观经济学分册](https://lib.intl.zju.edu.cn/node/4056)
-  - [中文] [经济学原理：宏观经济学分册](https://libm.nwupl.edu.cn/bookInfo_01h0221593.html)
+  - [中文] [经济学原理：微观经济学分册](https://book.douban.com/subject/11530078/)
+  - [中文] [经济学原理：宏观经济学分册](https://book.douban.com/subject/11530079/)
   - [英文] [Principles of Economics](https://www.cengage.com/c/principles-of-economics-10e-mankiw/9780357722718)
 
 ### [《贫穷的本质：我们为什么摆脱不了贫穷》](https://readatlas.si/zh/works/poor-economics/)
@@ -28,7 +28,7 @@
 - **作者：** 阿比吉特·班纳吉、埃斯特·迪弗洛 · **深度：** 理解
 - **入选理由：** 在曼昆教材的激励框架之后，通过印度等地的营养、教育与小额信贷案例，学习经济学如何用田野证据检验解释，以及为何相同政策在不同环境里的效果会变。
 - **版本与来源：**
-  - [中文] [贫穷的本质：我们为什么摆脱不了贫穷](https://libm.nwupl.edu.cn/bookInfo_01h0037055.html)
+  - [中文] [贫穷的本质：我们为什么摆脱不了贫穷](https://book.douban.com/subject/21966353/)
   - [英文] [Poor Economics: A Radical Rethinking of the Way to Fight Global Poverty](https://wfp.tind.io/record/7537?ln=en)
 
 
@@ -41,7 +41,7 @@
 - **作者：** 理查德·A. 布雷利、斯图尔特·C. 迈尔斯、弗兰克林·艾伦 · **深度：** 理解
 - **入选理由：** 以公司投融资为切入口，串联折现、资本成本、资本结构和公司治理，适合具有基础经济学与会计知识的读者。
 - **版本与来源：**
-  - [中文] [公司财务原理](https://opac.uibe.edu.cn/opac/book/f20ce7fd24d0d9f9b38c9edc87aa7444)
+  - [中文] [公司财务原理](https://book.douban.com/subject/10439655/)
   - [英文] [Principles of Corporate Finance](https://ci.nii.ac.jp/ncid/BB01196463?l=en)
 
 
@@ -54,7 +54,7 @@
 - **作者：** 伯顿·G. 马尔基尔 · **深度：** 入门
 - **入选理由：** 通过历史泡沫与投资策略的比较，引入市场效率、分散化和投资成本，便于初学者理解指数投资背后的论证。
 - **版本与来源：**
-  - [中文] [漫步华尔街](https://opac.fzu.edu.cn/bookInfo_01h0695380.html)
+  - [中文] [漫步华尔街](https://book.douban.com/subject/37220253/)
   - [英文] [A Random Walk Down Wall Street: The Time-Tested Strategy for Successful Investing](https://ci.nii.ac.jp/ncid/BB11510633)
 
 
@@ -67,7 +67,7 @@
 - **作者：** 卡伦·伯曼、乔·奈特、约翰·凯斯 · **深度：** 入门
 - **入选理由：** 从管理者实际读表的问题讲解利润表、资产负债表和现金流量表，特别适合学习利润与现金流为何会出现差异。
 - **版本与来源：**
-  - [中文] [财务智慧：如何理解数字的真正含义](https://www.yuntaigo.com/book.action?recordid=bmZua2ZubWM5Nzg3MTExNzA3Mzg3)
+  - [中文] [财务智慧：如何理解数字的真正含义](https://book.douban.com/subject/3007108/)
   - [英文] [Financial Intelligence: A Manager’s Guide to Knowing What the Numbers Really Mean](https://libkoha.alfaisal.edu/cgi-bin/koha/opac-detail.pl?biblionumber=6594&shelfbrowse_itemnumber=7611)
 
 ### [《世界上最简单的会计书》](https://readatlas.si/zh/works/the-accounting-game/)
@@ -75,8 +75,8 @@
 - **作者：** 达雷尔·穆利斯、朱迪丝·奥洛夫 · **深度：** 应用
 - **入选理由：** 《财务智慧》从读报表出发，本书用经营柠檬水摊的连续练习，帮助读者把进货、赊销和费用逐步记入报表，检验自己能否解释每笔业务如何改变余额。
 - **版本与来源：**
-  - [中文] [世界上最简单的会计书](https://wxtsg.bzpt.edu.cn/museweb/showmarc/table.asp?crc=26D5F8FEB38D87200F60D3923FC9F666&nTmpKzh=151747)
-  - [英文] [The Accounting Game: Basic Accounting Fresh from the Lemonade Stand](https://www.sourcebooks.com/9781402211867-the-accounting-game-tp.html)
+  - [中文] [世界上最简单的会计书](https://book.douban.com/subject/25747852/)
+  - [英文] [The Accounting Game: Basic Accounting Fresh from the Lemonade Stand](https://books.google.com/books?vid=ISBN9781402211867)
 
 
 ---
@@ -97,7 +97,7 @@
 - **入选理由：** 按税种梳理课税对象、计税结构与征管，适合系统学习中国税制。办理具体事项时可回查税务机关公布的现行规则。
 - **适用说明：** 系统介绍中国现行税收制度与税种规则。
 - **版本与来源：**
-  - [中文] [中国税制（第十三版）](https://www.aijiaocai.com/textbook/details?textbook_id=12415672)
+  - [中文] [中国税制（第十三版）](https://book.douban.com/subject/10607941/)
 
 
 ---
@@ -110,7 +110,7 @@
 - **入选理由：** 按风险分担、保险合同、人身与财产保险、再保险等主题建立框架，帮助读者理解保费和保险责任背后的机制。
 - **适用说明：** 结合中国保险市场与监管框架讲解保险基本原理。
 - **版本与来源：**
-  - [中文] [保险学](https://opac.uibe.edu.cn/opac/book/69124d0d2bebed36b4eb2d07f753d089)
+  - [中文] [保险学](https://book.douban.com/subject/23011005/)
 
 ### [《Insurance and Behavioral Economics: Improving Decisions in the Most Misunderstood Industry》](https://readatlas.si/zh/works/insurance-and-behavioral-economics/)
 
@@ -118,7 +118,7 @@
 - **入选理由：** 将风险共担、逆向选择和道德风险等保险原理与行为经济学结合，解释人为何常低估小概率高损失风险并做出失衡投保选择。
 - **适用说明：** 阐述风险共担、逆向选择与行为偏差等通用保险原理，结合美国保险市场案例。
 - **版本与来源：**
-  - [英文] [Insurance and Behavioral Economics: Improving Decisions in the Most Misunderstood Industry](https://www.cambridge.org/core/product/identifier/9781139050319/type/book)
+  - [英文] [Insurance and Behavioral Economics: Improving Decisions in the Most Misunderstood Industry](https://www.cambridge.org/core/books/insurance-and-behavioral-economics/01C51CD5EB48B09AD88DAA8DCE407F45)
 
 
 ---
@@ -130,7 +130,7 @@
 - **作者：** 摩根·豪泽尔 · **深度：** 认识
 - **入选理由：** 由通俗案例解释储蓄习惯、安全边际和长期复利对家庭财务的影响，可作为进一步学习预算和资产配置的起点。
 - **版本与来源：**
-  - [中文] [金钱心理学：财富、人性和幸福的永恒真相](https://opac.lib.uibe.edu.cn/opac/book/cd1ee8eb4eda2a33e9cd640e34c4f43c)
+  - [中文] [金钱心理学：财富、人性和幸福的永恒真相](https://book.douban.com/subject/36415996/)
   - [英文] [The Psychology of Money: Timeless Lessons on Wealth, Greed, and Happiness](https://www.panmacmillan.com/authors/morgan-housel/the-psychology-of-money/9780857197689)
 
 ### [《中国家庭金融调查（第六轮）研究报告》](https://readatlas.si/zh/works/work-12-de8a9bc0/)
@@ -151,7 +151,7 @@
 - **作者：** 威廉姆·B. 布鲁格曼、杰夫瑞·D. 费雪 · **深度：** 深入
 - **入选理由：** 用估值、租赁现金流、贷款与资本结构分析住宅和商业地产，适合具有折现和财务报表基础的读者。
 - **版本与来源：**
-  - [中文] [房地产融资与投资](https://opac.uibe.edu.cn/opac/book/5036992f9e97fa09b6db644386e829f5)
+  - [中文] [房地产融资与投资](https://book.douban.com/subject/1126096/)
   - [英文] [Real Estate Finance and Investments](https://www.mheducation.com/highered/product/real-estate-finance-and-investments-brueggeman.html)
 
 
@@ -164,5 +164,5 @@
 - **作者：** 约翰·C. 赫尔 · **深度：** 深入
 - **入选理由：** 用银行及其他金融机构的业务案例区分市场、信用、操作和流动性风险，帮助有统计与金融基础的读者深入风险计量和压力测试。
 - **版本与来源：**
-  - [中文] [风险管理与金融机构（原书第5版）](https://www.cmpedu.com/books/book/5604237.htm)
+  - [中文] [风险管理与金融机构（原书第5版）](https://book.douban.com/subject/2321818/)
   - [英文] [Risk Management and Financial Institutions](https://www.wiley.com/en-gb/risk-management-and-financial-institutions-5th-edition-p-9781119448099)（第五版）

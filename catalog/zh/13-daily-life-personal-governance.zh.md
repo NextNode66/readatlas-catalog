@@ -19,7 +19,7 @@
 - **作者：** John S. Hammond、Ralph L. Keeney、Howard Raiffa · **深度：** 应用
 - **入选理由：** 用目标、备选方案、后果和取舍来比较复杂选择，适合用于价格、使用成本与实际需求难以同时权衡的大额消费。
 - **版本与来源：**
-  - [中文] [决策的艺术](https://opac.ouc.edu.cn/mspace/searchDetailLocal/m700058bd957722eaeb78a8a8fc7bdf2d)
+  - [中文] [决策的艺术](https://book.douban.com/subject/26803289/)
   - [英文] [Smart Choices: A Practical Guide to Making Better Decisions](https://www.pon.harvard.edu/shop/smart-choices-a-practical-guide-to-making-better-decisions/)
 
 
@@ -40,7 +40,7 @@
 - **入选理由：** 通过合同纠纷、居住权和肖像权等案例，帮助普通读者识别日常争议涉及哪些民事权利和义务，并找到相关法律概念。
 - **适用说明：** 围绕《中华人民共和国民法典》讲解日常民事法律常识。
 - **版本与来源：**
-  - [中文] [民法典与日常生活](https://wk.sjtu.edu.cn/wkfc_dbcg_dbxcg/1869.html)
+  - [中文] [民法典与日常生活](https://book.douban.com/subject/35160295/)
 
 
 ---
@@ -52,7 +52,7 @@
 - **作者：** 马修·德斯蒙德 · **深度：** 理解
 - **入选理由：** 跟随密尔沃基的租户与房东，理解租金负担、驱逐和住房不稳定为何会相互强化，并留意结论依赖的地方制度。
 - **版本与来源：**
-  - [中文] [扫地出门：美国城市的贫穷与暴利](https://opac.uibe.edu.cn/opac/book/6e0f10a72434cd95e4a796a22913566a)
+  - [中文] [扫地出门：美国城市的贫穷与暴利](https://book.douban.com/subject/27156017/)
   - [英文] [Evicted: Poverty and Profit in the American City](https://www.penguinrandomhouse.com/books/247816/evicted-by-matthew-desmond/9780553447446/)
 
 ### [《小家，越住越大》](https://readatlas.si/zh/works/work-13-9229c536/)
@@ -61,7 +61,7 @@
 - **入选理由：** 《扫地出门》讨论能否住得稳定，本书解决住进小户型后如何使用面积。可先画出玄关、厨房和起居区的日常动线，再用书中的尺寸与收纳示意判断哪些改动值得做。
 - **适用说明：** 立足中国城市住宅户型的家居收纳与空间整理实务指南。
 - **版本与来源：**
-  - [中文] [小家，越住越大](https://multcolib.bibliocommons.com/v2/record/S152C586187)
+  - [中文] [小家，越住越大](https://book.douban.com/subject/26775466/)
 
 
 ---
@@ -73,7 +73,7 @@
 - **作者：** 迈克尔·波伦 · **深度：** 认识
 - **入选理由：** 从购物与进餐场景切入，帮助读者辨识加工程度并关注饮食结构，适合作为觉察日常饮食习惯的短读物。
 - **版本与来源：**
-  - [中文] [吃的法则：经典日常饮食手册](https://www.sanmin.com.tw/product/index/006314398)
+  - [中文] [吃的法则：经典日常饮食手册](https://book.douban.com/subject/27046025/)
   - [英文] [Food Rules: An Eater’s Manual](https://michaelpollan.com/books/food-rules-illustrated-edition/)（插图增订版）
 
 ### [《中国居民膳食指南（2022）》](https://readatlas.si/zh/works/work-13-6f5043f6/)
@@ -82,7 +82,7 @@
 - **入选理由：** 在波伦的简短饮食原则之后，按中国常见食物和就餐场景查阅膳食宝塔、配餐示例与分人群指南，用于安排购物清单和家庭餐食。
 - **适用说明：** 面向中国居民的官方膳食结构与日常饮食指南。
 - **版本与来源：**
-  - [中文] [中国居民膳食指南（2022）](https://www.cnsoc.org/bookpublica/0522202019.html)
+  - [中文] [中国居民膳食指南（2022）](https://book.douban.com/subject/35885945/)
 
 
 ---
@@ -94,7 +94,7 @@
 - **作者：** 雪瑞·孟德森 · **深度：** 应用
 - **入选理由：** 系统覆盖家务计划、洗衣、清洁、食品储存和居家安全，适合作为遇到具体家务时分主题查阅的手册。
 - **版本与来源：**
-  - [中文] [家事的撫慰（套書）](https://www.bookrep.com.tw/?at=bookcontent&cl=book&id=8707&md=gwindex)
+  - [中文] [家事的撫慰（套書）](https://book.douban.com/subject/35469256/)
   - [英文] [Home Comforts: The Art and Science of Keeping House](https://www.simonandschuster.com/books/Home-Comforts/Cheryl-Mendelson/9780743272384)
 
 
@@ -107,7 +107,7 @@
 - **作者：** 布鲁斯·施奈尔 · **深度：** 理解
 - **入选理由：** 解释数据如何被平台、企业与公共机构收集并用于画像，帮助读者理解个人信息暴露的来源和可用隐私措施的边界。
 - **版本与来源：**
-  - [中文] [隱形帝國：誰控制大數據，誰就控制你的世界](https://asifbooks.com.tw/book.php?book_sn=1508)
+  - [中文] [隱形帝國：誰控制大數據，誰就控制你的世界](https://book.douban.com/subject/26769227/)
   - [英文] [Data and Goliath: The Hidden Battles to Collect Your Data and Control Your World](https://www.schneier.com/books/data-and-goliath/)
 
 
@@ -144,7 +144,7 @@
 - **作者：** 东京都 · **深度：** 应用
 - **入选理由：** 图解震前准备、灾时避难和家庭储备，便于把风险意识转成可演练的家庭安排，其中的预警渠道和避难点信息适用于东京。
 - **版本与来源：**
-  - [中文] [东京防灾](https://www.bousai.metro.tokyo.lg.jp/1028036/1028051/1029142.html)
+  - [中文] [东京防灾](https://book.douban.com/subject/26976710/)
   - [英文] [Disaster Preparedness Tokyo](https://www.bousai.metro.tokyo.lg.jp/1028036/1028051/1029136.html)
   - [日文] [東京防災](https://www.bousai.metro.tokyo.lg.jp/1028036/1028051/index.html)
 
@@ -154,4 +154,4 @@
 - **入选理由：** 《东京防灾》侧重家庭备灾与避难，本书用中国公共活动场景的流程图和示范材料介绍现场救护，适合作为参加急救培训前的预习和课后复习。
 - **适用说明：** 国内公共急救培训手册，正文与日常场景贴合国内应急体系。
 - **版本与来源：**
-  - [中文] [救在身边·应急救护手册（含英、韩、日文）](https://www.hznu.edu.cn/c/2023-06-16/2857117.shtml)
+  - [中文] [救在身边·应急救护手册（含英、韩、日文）](https://book.douban.com/subject/36474307/)
