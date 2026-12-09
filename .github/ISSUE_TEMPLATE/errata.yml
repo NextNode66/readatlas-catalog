@@ -1,0 +1,40 @@
+name: Errata or Broken Link / 勘误或失效链接反馈
+description: Report a broken book source link, edition mismatch, translation typo, or factual error / 反馈失效书源链接、版本偏差或文案勘误
+title: "[Errata] "
+labels: ["errata"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢帮助校对 ReadAtlas 的书目与版本来源。你可以用中文或英文填写以下信息。
+        Thanks for helping verify ReadAtlas entries. Both English and Chinese reports are welcome.
+  - type: input
+    id: page
+    attributes:
+      label: Page URL or Work ID / 页面链接或作品 ID
+      description: Pre-filled automatically when opened from a work page / 从作品页点入会自动带出
+      placeholder: https://readatlas.si/works/deep-work/ or deep-work
+    validations:
+      required: false
+  - type: dropdown
+    id: category
+    attributes:
+      label: Issue Type / 问题类型
+      options:
+        - Broken or 404 edition link / 版本或馆藏链接失效
+        - Wrong edition, author, or bibliographic metadata / 版本、作者或出版信息有误
+        - Translation or phrasing typo / 翻译或文本勘误
+        - Taxonomy placement or reading depth suggestion / 分类归属或阅读深度建议
+        - Other / 其他
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details & Reference Source / 具体说明与参考来源
+      description: Describe what looks wrong and share a publisher, library OPAC, or WorldCat URL if available. / 请描述具体问题，如有权威出版社、图书馆 OPAC 或 WorldCat 链接欢迎一并附上。
+      placeholder: |
+        1. What is wrong:
+        2. Suggested correction / verified URL:
+    validations:
+      required: true

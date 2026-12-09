@@ -1,0 +1,39 @@
+name: Suggest a Book or Topic / 推荐书目或专题选题
+description: Suggest a verified book for an existing subfield or propose a new deep-reading topic / 推荐某领域书目或建议新的专题阅读路径
+title: "[Suggestion] "
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎推荐值得收录的经典/实用作品，或建议一个围绕现实问题展开的跨领域深读专题（中英文皆可）。
+        Suggest a high-signal book for the atlas or propose a cross-domain topic path grounded in a real-world question.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Suggestion Type / 建议类型
+      options:
+        - Add a book to a domain or subfield / 补充某领域或细分方向书目
+        - Propose a new curated topic path / 建议新的跨领域深读专题
+        - Suggest a missing subfield or domain link / 补充遗漏的细分方向或跨领域关联
+    validations:
+      required: true
+  - type: input
+    id: target
+    attributes:
+      label: Target Domain, Subfield, or Question / 对应领域或现实问题
+      placeholder: e.g., Economics & Wealth -> Insurance / 经济与财富 -> 保险
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Book Title, Author, Rationale & Source URL / 书名作者、推荐理由与版本出处
+      description: Please share why this work belongs at a certain depth (Awareness / Intro / Understanding / Application / Deep Dive) and a verifiable publisher/library URL if possible.
+      placeholder: |
+        - Title & Author / 书名与作者:
+        - Suggested Depth / 建议阅读深度:
+        - Why it belongs / 推荐理由与对比视角:
+        - Publisher / Library / WorldCat URL / 来源链接:
+    validations:
+      required: true
