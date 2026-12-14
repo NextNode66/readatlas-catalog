@@ -4,7 +4,7 @@
 
 - **所属板块:** 建立关系与共同生活
 - **核心问题:** 如何理解他人、建立信任并展开合作？
-- **规模:** 7 个细分方向 · 10 条收录（10 部独立作品）
+- **规模:** 7 个细分方向 · 11 条收录（11 部独立作品）
 
 人际关系与沟通探讨人如何在合作、分歧和群处中理解彼此的立场与边界。从社会心理、非暴力沟通到谈判、冲突调解与组织互动，这些学科帮读者看清关系中的隐性张力，在保持尊重的同时有效推进共识。
 
@@ -42,6 +42,14 @@
 - **版本与来源：**
   - [中文] [高难度谈话](https://book.douban.com/subject/5913475/)
   - [英文] [Difficult Conversations: How to Discuss What Matters Most](https://www.penguin.co.uk/books/24713/difficult-conversations-by-heen-bruce-pattondouglas-stonesheila/9780670921348)
+
+### [《不成熟的父母》](https://readatlas.si/zh/works/adult-children-of-emotionally-immature-parents/)
+
+- **作者：** Lindsay C. Gibson · **深度：** 应用
+- **入选理由：** 基于临床观察归纳情感不成熟照料者的常见互动模式，帮助成年子女识别情绪边界并练习冷静抽离。作者提出的父母类型属于临床经验与自助框架而非诊断标准；在中国语境下需结合代际经济依赖与实际赡养责任来评估边界做法。
+- **版本与来源：**
+  - [中文] [不成熟的父母](https://book.douban.com/subject/27045252/)
+  - [英文] [Adult Children of Emotionally Immature Parents: How to Heal from Distant, Rejecting, or Self-Involved Parents](https://www.newharbinger.com/9781626251700/adult-children-of-emotionally-immature-parents/)
 
 
 ---

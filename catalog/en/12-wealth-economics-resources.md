@@ -4,11 +4,11 @@
 
 - **Section:** Work, Wealth & Daily Life
 - **Core Question:** How is wealth produced, circulated, and stewarded across time?
-- **Coverage:** 9 subfields · 11 entries (11 unique works)
+- **Coverage:** 9 subfields · 13 entries (13 unique works)
 
 Wealth, Economics & Resources examines how resources are produced, allocated, and compounded over time, and how households protect against financial risk. From macroeconomic principles, accounting, and investing to taxation, insurance, and personal finance, this domain builds clear judgment around assets, incentives, and uncertainty.
 
-- **Connected Domains:** [Decision & Action](06-decision-and-action.md)
+- **Connected Domains:** [Decision & Action](06-decision-and-action.md), [Decision & Action](06-decision-and-action.md)
 
 ---
 
@@ -51,6 +51,14 @@ Wealth, Economics & Resources examines how resources are produced, allocated, an
 - **Why Included:** Contrasts historical bubbles with active and passive strategies to introduce market efficiency, diversification, and fees, helping beginners grasp the case for index investing.
 - **Verified Editions & Sources:**
   - [English] [A Random Walk Down Wall Street: The Time-Tested Strategy for Successful Investing](https://ci.nii.ac.jp/ncid/BB11510633)
+
+### [The Little Book of Common Sense Investing: The Only Way to Guarantee Your Fair Share of Stock Market Returns](https://readatlas.si/works/the-little-book-of-common-sense-investing/)
+
+- **Authors:** John C. Bogle · **Depth:** Introduction
+- **Why Included:** Uses aggregate cost arithmetic to show how management fees, transaction costs, taxes, and benchmark tracking difference shape net long-term returns (distinguishing tracking difference from tracking error, the volatility of return deviations); read alongside A Random Walk Down Wall Street while adjusting for U.S. fund structures and local tax or market rules (10th Anniversary ed.).
+- **Regional Scope:** Analyzes U.S. mutual-fund fee structures and S&P 500 benchmarks; adapt cost, tax, and index-tracking details to local markets.
+- **Verified Editions & Sources:**
+  - [English] [The Little Book of Common Sense Investing: The Only Way to Guarantee Your Fair Share of Stock Market Returns](https://www.wiley.com/en-us/shop/general-finance-investments/the-little-book-of-common-sense-investing-the-only-way-to-guarantee-your-fair-share-of-stock-market-returns-updated-and-revised-p-9781119404507) (10th Anniversary ed.)
 
 
 ---
@@ -125,6 +133,13 @@ Wealth, Economics & Resources examines how resources are produced, allocated, an
 ---
 
 ## Risk Management
+
+### [The Black Swan: The Impact of the Highly Improbable](https://readatlas.si/works/the-black-swan/)
+
+- **Authors:** Nassim Nicholas Taleb · **Depth:** Understanding
+- **Why Included:** Challenges overreliance on Gaussian volatility and VaR models in financial risk management, noting heavy-tailed market shocks (without assuming all extreme crises obey a single power-law distribution) alongside Hull-style quantitative texts while separating portfolio robustness from the author’s broader philosophical polemic.
+- **Verified Editions & Sources:**
+  - [English] [The Black Swan: The Impact of the Highly Improbable](https://www.penguinrandomhouse.com/books/176226/the-black-swan-second-edition-by-nassim-nicholas-taleb/) (2nd ed.)
 
 ### [Risk Management and Financial Institutions](https://readatlas.si/works/risk-management-and-financial-institutions/)
 

@@ -6,7 +6,7 @@
 
 This repository serves two purposes:
 1. **Public Feedback & Contribution Hub**: Report broken source links, edition errors, translation issues, or suggest new books and cross-domain topics via GitHub Issues.
-2. **Read-Only Catalog Mirror**: Browse a clean, readable Markdown snapshot of all 5 sections, 18 domains, 140 subfields, 206 English-indexed works (216 in Chinese), and 2 curated topic paths, with direct links back to interactive domain/work pages on [readatlas.si](https://readatlas.si/).
+2. **Read-Only Catalog Mirror**: Browse a clean, readable Markdown snapshot of all 5 sections, 18 domains, 140 subfields, 220 English-indexed works (230 in Chinese), and 7 curated topic paths, with direct links back to interactive domain/work pages on [readatlas.si](https://readatlas.si/).
 
 ---
 
@@ -24,9 +24,9 @@ This repository serves two purposes:
 
 | Directory | Contents | Scope |
 | --- | --- | --- |
-| [English Catalog](catalog/en/README.md) | 5 sections · 18 domains · 140 subfields | 206 works (212 domain entries, 243 source links) |
-| [Chinese Catalog](catalog/zh/README.md) | 5 大板块 · 18 个一级领域 · 140 个细分方向 | 216 works (222 domain entries, 450 source links; includes Chinese-only titles) |
-| [Curated Topic Paths](topics/README.md) | Cross-domain reading guides grounded in real questions | 2 bilingual paths |
+| [English Catalog](catalog/en/README.md) | 5 sections · 18 domains · 140 subfields | 220 works (230 domain entries, 261 source links) |
+| [Chinese Catalog](catalog/zh/README.md) | 5 大板块 · 18 个一级领域 · 140 个细分方向 | 230 works (240 domain entries, 486 source links; includes Chinese-only titles) |
+| [Curated Topic Paths](topics/README.md) | Cross-domain reading guides grounded in real questions | 7 bilingual paths |
 
 ---
 

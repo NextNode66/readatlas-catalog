@@ -4,9 +4,11 @@
 
 - **Section:** World, Civilization & Meaning
 - **Core Question:** How is technology reshaping humanity, and where might society head next?
-- **Coverage:** 8 subfields · 16 entries (16 unique works)
+- **Coverage:** 8 subfields · 19 entries (19 unique works)
 
 Technology, Industry & Futures tracks how computing, artificial intelligence, energy systems, and biotechnology redraw the boundaries of production and human life. Linking engineering principles, industrial history, and philosophy of technology, it equips readers to weigh genuine breakthroughs alongside systemic risks and ethical limits.
+
+- **Connected Domains:** [Society, Institutions & Public Life](10-society-institutions-public-life.md), [Society, Institutions & Public Life](10-society-institutions-public-life.md)
 
 ---
 
@@ -30,6 +32,13 @@ Technology, Industry & Futures tracks how computing, artificial intelligence, en
 ---
 
 ## Artificial Intelligence
+
+### [Co-Intelligence: Living and Working with AI](https://readatlas.si/works/co-intelligence/)
+
+- **Authors:** Ethan Mollick · **Depth:** Introduction
+- **Why Included:** Summarizes early generative-AI collaboration patterns and the uneven “jagged technological frontier,” offering practical principles for verification and human oversight while noting how quickly specific model capabilities and examples age.
+- **Verified Editions & Sources:**
+  - [English] [Co-Intelligence: Living and Working with AI](https://www.penguinrandomhouse.com/books/741805/co-intelligence-by-ethan-mollick/)
 
 ### [Human Compatible](https://readatlas.si/works/human-compatible/)
 
@@ -129,6 +138,13 @@ Technology, Industry & Futures tracks how computing, artificial intelligence, en
 - **Verified Editions & Sources:**
   - [English] [The Box: How the Shipping Container Made the World Smaller and the World Economy Bigger](https://press.princeton.edu/books/paperback/9780691170817/the-box)
 
+### [Power and Progress: Our Thousand-Year Struggle Over Technology and Prosperity](https://readatlas.si/works/power-and-progress/)
+
+- **Authors:** Daron Acemoglu, Simon Johnson · **Depth:** Understanding
+- **Why Included:** Compares historical episodes of mechanization and industrial concentration to ask when automation augments workers versus displaces wages; pair with Technological Revolutions and Financial Capital to contrast institutional bargaining with financial-cycle views.
+- **Verified Editions & Sources:**
+  - [English] [Power and Progress: Our Thousand-Year Struggle Over Technology and Prosperity](https://www.hachettebookgroup.com/titles/daron-acemoglu/power-and-progress/9781541702547/)
+
 ### [Toyota Production System: Beyond Large-Scale Production](https://readatlas.si/works/toyota-production-system/)
 
 - **Authors:** Taiichi Ohno · **Depth:** Application
@@ -195,3 +211,10 @@ Technology, Industry & Futures tracks how computing, artificial intelligence, en
 - **Why Included:** Examines how new technologies emerge through combinations of existing ones, and how harnessing new natural phenomena reshapes whole industries.
 - **Verified Editions & Sources:**
   - [English] [The Nature of Technology](https://www.simonandschuster.com/books/The-Nature-of-Technology/W-Brian-Arthur/9781416544067)
+
+### [The Age of Surveillance Capitalism: The Fight for a Human Future at the New Frontier of Power](https://readatlas.si/works/the-age-of-surveillance-capitalism/)
+
+- **Authors:** Shoshana Zuboff · **Depth:** Deep Dive
+- **Why Included:** Extends technology philosophy into the political economy of behavioral data extraction and automated influence; best read alongside Security Engineering/data-privacy works and critical responses from economic historians on corporate scale and historical novelty.
+- **Verified Editions & Sources:**
+  - [English] [The Age of Surveillance Capitalism: The Fight for a Human Future at the New Frontier of Power](https://www.hachettebookgroup.com/titles/shoshana-zuboff/the-age-of-surveillance-capitalism/9781610395694/)

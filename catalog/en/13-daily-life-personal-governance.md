@@ -4,7 +4,7 @@
 
 - **Section:** Work, Wealth & Daily Life
 - **Core Question:** How do we handle the practical challenges of everyday life?
-- **Coverage:** 9 subfields · 9 entries (9 unique works)
+- **Coverage:** 9 subfields · 10 entries (10 unique works)
 
 Daily Life & Personal Governance centers on ordinary yet consequential decisions that underpin daily order and safety. Covering consumer choice, everyday law, housing, food, home care, digital literacy, privacy, and emergency preparedness, it translates specialist knowledge into rules people can use every day.
 
@@ -85,6 +85,13 @@ Daily Life & Personal Governance centers on ordinary yet consequential decisions
 ---
 
 ## Digital Literacy
+
+### [Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy](https://readatlas.si/works/weapons-of-math-destruction/)
+
+- **Authors:** Cathy O'Neil · **Depth:** Understanding
+- **Why Included:** Examines credit scoring, hiring screens, teacher evaluations, and recidivism models through three warning signs—opacity, scale, and harm—plus feedback loops that reinforce historical bias in everyday digital systems.
+- **Verified Editions & Sources:**
+  - [English] [Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy](https://www.penguinrandomhouse.com/books/241363/weapons-of-math-destruction-by-cathy-oneil/)
 
 ### [Web Literacy for Student Fact-Checkers](https://readatlas.si/works/web-literacy-for-student-fact-checkers/)
 

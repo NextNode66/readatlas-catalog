@@ -4,11 +4,11 @@
 
 - **所属板块:** 认识自己与生命
 - **核心问题:** 我是谁？如何理解自己的特点和行为？
-- **规模:** 6 个细分方向 · 11 条收录（11 部独立作品）
+- **规模:** 6 个细分方向 · 12 条收录（12 部独立作品）
 
 自我与人格关注“我是谁”以及个体行为差异从何而来。它连接人格特质、成长阶段、内在动机与行为科学，帮助读者辨认自己稳定的倾向、习惯化的反应模式，以及环境在其中塑造了多少成分。
 
-- **跨领域关联:** [决策与行动](06-decision-and-action.zh.md)
+- **跨领域关联:** [决策与行动](06-decision-and-action.zh.md)、[学习与成长](05-learning-and-growth.zh.md)
 
 ---
 
@@ -96,6 +96,14 @@
 ---
 
 ## 行为科学
+
+### [《习惯心理学：如何实现持久的积极改变》](https://readatlas.si/zh/works/good-habits-bad-habits/)
+
+- **作者：** Wendy Wood · **深度：** 理解
+- **入选理由：** 基于自动化行为与情境线索实验解释为什么有意识的自控力常败给稳定习惯，可与侧重公共选择架构的《助推》并读，观察个体如何通过调整环境摩擦改写日常行为。
+- **版本与来源：**
+  - [中文] [习惯心理学：如何实现持久的积极改变](https://book.douban.com/subject/35582228/)
+  - [英文] [Good Habits, Bad Habits: The Science of Making Positive Changes That Stick](https://www.panmacmillan.com/authors/wendy-wood/good-habits-bad-habits/9781035042135)
 
 ### [《助推：终极版》](https://readatlas.si/zh/works/nudge/)
 

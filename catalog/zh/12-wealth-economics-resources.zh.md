@@ -4,11 +4,11 @@
 
 - **所属板块:** 生存、资源与创造价值
 - **核心问题:** 财富如何产生、流动和积累？如何管理个人资产？
-- **规模:** 9 个细分方向 · 14 条收录（14 部独立作品）
+- **规模:** 9 个细分方向 · 16 条收录（16 部独立作品）
 
 财富、经济与资源管理研究资源如何被生产、分配与跨时间配置，以及个人与家庭如何抵御财务风险。从宏观经济规律、会计与投资原则到税务、保险和个人理财，这一领域帮助读者建立清晰的资产与风险意识。
 
-- **跨领域关联:** [决策与行动](06-decision-and-action.zh.md)
+- **跨领域关联:** [决策与行动](06-decision-and-action.zh.md)、[决策与行动](06-decision-and-action.zh.md)
 
 ---
 
@@ -56,6 +56,15 @@
 - **版本与来源：**
   - [中文] [漫步华尔街](https://book.douban.com/subject/37220253/)
   - [英文] [A Random Walk Down Wall Street: The Time-Tested Strategy for Successful Investing](https://ci.nii.ac.jp/ncid/BB11510633)
+
+### [《博格论指数基金》](https://readatlas.si/zh/works/the-little-book-of-common-sense-investing/)
+
+- **作者：** John C. Bogle · **深度：** 入门
+- **入选理由：** 用费用算术解释管理费、交易成本、税费与基准偏离对长期净回报的影响，同时说明不同指数基金即便跟踪同一指数也会呈现不同的收益偏离（Tracking Difference）与跟踪误差（Tracking Error，反映差异波动率），适合与《漫步华尔街》并读建立基础指数认知。本书讨论基于美国共同基金环境（勿与作者另一部长篇著作《共同基金常识》或其他作者同名书混淆）。
+- **适用说明：** 基于美国共同基金费率与指数基准数据；在其他市场使用需结合本地基金费率、分红税制与指数编制规则。
+- **版本与来源：**
+  - [中文] [博格论指数基金](https://book.douban.com/subject/37145359/)
+  - [英文] [The Little Book of Common Sense Investing: The Only Way to Guarantee Your Fair Share of Stock Market Returns](https://www.wiley.com/en-us/shop/general-finance-investments/the-little-book-of-common-sense-investing-the-only-way-to-guarantee-your-fair-share-of-stock-market-returns-updated-and-revised-p-9781119404507)（10周年修订版）
 
 
 ---
@@ -158,6 +167,14 @@
 ---
 
 ## 风险管理
+
+### [《黑天鹅：如何应对不可预知的未来》](https://readatlas.si/zh/works/the-black-swan/)
+
+- **作者：** Nassim Nicholas Taleb · **深度：** 理解
+- **入选理由：** 从金融市场重尾危机（重尾并不意味着必定遵循幂律分布）和模型脆弱性出发，提醒投资者警惕正态波动假设与高杠杆风险，与《风险管理与金融机构》的量化计量工具形成对照（英文为第2版）。
+- **版本与来源：**
+  - [中文] [黑天鹅：如何应对不可预知的未来](https://book.douban.com/subject/3837280/)
+  - [英文] [The Black Swan: The Impact of the Highly Improbable](https://www.penguinrandomhouse.com/books/176226/the-black-swan-second-edition-by-nassim-nicholas-taleb/)（第2版）
 
 ### [《风险管理与金融机构（原书第5版）》](https://readatlas.si/zh/works/risk-management-and-financial-institutions/)
 

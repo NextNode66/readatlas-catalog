@@ -4,7 +4,7 @@
 
 - **所属板块:** 发展个人能力
 - **核心问题:** 如何产生新想法并把思想传递给别人？
-- **规模:** 8 个细分方向 · 11 条收录（11 部独立作品）
+- **规模:** 8 个细分方向 · 12 条收录（12 部独立作品）
 
 创造与表达研究新想法如何从经验中孕育，并通过语言、叙事或视觉设计准确传递给他人。它涵盖非虚构写作、古典修辞、媒介传播、设计思维与叙事分析，既服务于专业创作，也训练日常中把复杂意思讲清楚的能力。
 
@@ -32,6 +32,14 @@
 - **版本与来源：**
   - [中文] [写作法宝：非虚构写作指南](https://book.douban.com/subject/25717756/)
   - [英文] [On Writing Well: The Classic Guide to Writing Nonfiction](https://libcat.uthsc.edu/cgi-bin/koha/opac-detail.pl?biblionumber=34532)
+
+### [《卡片笔记写作法》](https://readatlas.si/zh/works/how-to-take-smart-notes/)
+
+- **作者：** Sönke Ahrens · **深度：** 应用
+- **入选理由：** 介绍卢曼卡片盒工作流，说明如何把阅读摘录改写为可连接的原子笔记并从中梳理出写作大纲，适合有持续非虚构写作需求的读者。注意区分笔记写作流与认知科学验证过的提取练习，避免把工具配置误当成思考本身。
+- **版本与来源：**
+  - [中文] [卡片笔记写作法](https://book.douban.com/subject/35503571/)
+  - [英文] [How to Take Smart Notes](https://www.soenkeahrens.de/en/takesmartnotes)
 
 
 ---

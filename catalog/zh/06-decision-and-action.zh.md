@@ -4,11 +4,11 @@
 
 - **所属板块:** 发展个人能力
 - **核心问题:** 如何做出更好的选择？如何在不确定性中行动？
-- **规模:** 7 个细分方向 · 11 条收录（11 部独立作品）
+- **规模:** 7 个细分方向 · 12 条收录（12 部独立作品）
 
 决策与行动关注人在信息不全、资源有限和结果不确定的处境中如何权衡并采取行动。从决策分析、博弈推演、行为偏差到系统思维与风险管理，这一领域帮助读者减少盲目拍板，看清选择背后的反馈与长期后果。
 
-- **跨领域关联:** [财富、经济与资源管理](12-wealth-economics-resources.zh.md)、[自我与人格](02-self-and-personality.zh.md)、[日常生活与个人治理](13-daily-life-personal-governance.zh.md)
+- **跨领域关联:** [财富、经济与资源管理](12-wealth-economics-resources.zh.md)、[自我与人格](02-self-and-personality.zh.md)、[日常生活与个人治理](13-daily-life-personal-governance.zh.md)、[财富、经济与资源管理](12-wealth-economics-resources.zh.md)
 
 ---
 
@@ -110,6 +110,14 @@
 - **版本与来源：**
   - [中文] [与天为敌：一部人类风险探索史](https://book.douban.com/subject/35099952/)
   - [英文] [Against the Gods: The Remarkable Story of Risk](https://www.wiley.com/en-us/shop/general-finance-investments/against-the-gods-the-remarkable-story-of-risk-p-9780471295631)
+
+### [《黑天鹅：如何应对不可预知的未来》](https://readatlas.si/zh/works/the-black-swan/)
+
+- **作者：** Nassim Nicholas Taleb · **深度：** 理解
+- **入选理由：** 区分受常态均值支配的环境与由罕见剧烈冲击主导的重尾现象（幂律分布是其中重要一类，但并非所有极端事件均遵循单一分布），剖析事后叙事偏误与常规风险模型的盲区（英文为第2版）。适合与《与天为敌》并读对照，同时注意把概率模型的适用界限与作者的个人哲学立场分开看待。
+- **版本与来源：**
+  - [中文] [黑天鹅：如何应对不可预知的未来](https://book.douban.com/subject/3837280/)
+  - [英文] [The Black Swan: The Impact of the Highly Improbable](https://www.penguinrandomhouse.com/books/176226/the-black-swan-second-edition-by-nassim-nicholas-taleb/)（第2版）
 
 
 ---

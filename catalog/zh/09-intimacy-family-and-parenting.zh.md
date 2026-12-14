@@ -4,7 +4,7 @@
 
 - **所属板块:** 建立关系与共同生活
 - **核心问题:** 如何建立亲密关系、经营家庭并养育下一代？
-- **规模:** 7 个细分方向 · 10 条收录（10 部独立作品）
+- **规模:** 7 个细分方向 · 11 条收录（11 部独立作品）
 
 亲密关系、家庭与养育关注一个人最紧密的情感纽带、伴侣协作与代际照护。它结合依恋理论、儿童发展、婚姻研究与家庭系统视角，既剖析个人在原生家庭与伴侣互动中的模式，也探讨社会结构对家庭生活的深刻影响。
 
@@ -21,6 +21,14 @@
 - **版本与来源：**
   - [中文] [亲密关系（第 8 版）](https://book.douban.com/subject/26585065/)
   - [英文] [Intimate Relationships](https://catalog.library.tamu.edu/Record/in00004173181/Details)
+
+### [《爱的7种对话》](https://readatlas.si/zh/works/hold-me-tight/)
+
+- **作者：** Sue Johnson · **深度：** 应用
+- **入选理由：** 介绍情绪取向伴侣治疗（EFT，早期由 Sue Johnson 与 Leslie Greenberg 共同发展）的七场关键对话，适合与《幸福的婚姻》的互动观测研究对照阅读。需区分个人阅读、团体课程与专业咨询的效果，且不适用于存在控制或暴力的关系（国内曾译《依恋与亲密关系》、台版《抱緊我》）。
+- **版本与来源：**
+  - [中文] [爱的7种对话](https://book.douban.com/subject/37126671/)
+  - [英文] [Hold Me Tight: Seven Conversations for a Lifetime of Love](https://www.hachettebookgroup.com/titles/dr-sue-johnson/hold-me-tight/9780316113007/)
 
 
 ---

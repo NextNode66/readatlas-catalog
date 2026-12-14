@@ -4,7 +4,7 @@
 
 - **Section:** Self & Life
 - **Core Question:** How does the body work, and how do we maintain health?
-- **Coverage:** 8 subfields · 12 entries (12 unique works)
+- **Coverage:** 8 subfields · 14 entries (14 unique works)
 
 Life & Body examines how the human organism runs, repairs damage, and ages over time. Connecting cellular and genetic mechanisms with nutrition, sleep, exercise, and clinical medicine, this domain helps readers interpret bodily signals, prevent illness, and make grounded health decisions.
 
@@ -33,6 +33,13 @@ Life & Body examines how the human organism runs, repairs damage, and ages over 
 - **Verified Editions & Sources:**
   - [English] [The Body: A Guide for Occupants](https://www.penguinrandomhouseretail.com/book/?isbn=9780593106297)
 
+### [Why Zebras Don't Get Ulcers](https://readatlas.si/works/why-zebras-dont-get-ulcers/)
+
+- **Authors:** Robert M. Sapolsky · **Depth:** Understanding
+- **Why Included:** Explains how neuroendocrine stress responses mobilize short-term survival yet strain cardiovascular, metabolic, and immune systems under chronic threat (3rd ed.); readers should distinguish animal-model findings from human clinical causation—especially avoiding simplistic claims that stress alone causes gastric ulcers.
+- **Verified Editions & Sources:**
+  - [English] [Why Zebras Don't Get Ulcers](https://us.macmillan.com/books/9780805073690/whyzebrasdontgetulcers/) (3rd ed.)
+
 ### [Textbook of Medical Physiology](https://readatlas.si/works/textbook-of-medical-physiology/)
 
 - **Authors:** Arthur C. Guyton, John E. Hall · **Depth:** Deep Dive
@@ -51,6 +58,13 @@ Life & Body examines how the human organism runs, repairs damage, and ages over 
 - **Why Included:** Uses surgical cases to show how clinicians operate amid uncertainty, error, and risk—illuminating the real-world conditions of clinical judgment.
 - **Verified Editions & Sources:**
   - [English] [Complications: A Surgeon's Notes on an Imperfect Science](https://us.macmillan.com/books/9781429972109/complications/)
+
+### [The Emperor of All Maladies: A Biography of Cancer](https://readatlas.si/works/the-emperor-of-all-maladies/)
+
+- **Authors:** Siddhartha Mukherjee · **Depth:** Understanding
+- **Why Included:** Traces cancer medicine across decades of clinical trials, surgery, chemotherapy, and patient advocacy to show how medical standards evolve through trial and revision; note that the 2013 Chinese edition predates the 2025 English revision with four new chapters.
+- **Verified Editions & Sources:**
+  - [English] [The Emperor of All Maladies: A Biography of Cancer](https://www.simonandschuster.com/books/The-Emperor-of-All-Maladies/Siddhartha-Mukherjee/9781668047033) (2025 updated ed. (4 new chapters))
 
 
 ---

@@ -5,7 +5,7 @@
 > **Core Question:** Faced with viral headlines, expert opinions, data charts, and personal anecdotes, how can an ordinary reader tell which arguments hold water and which only sound convincing?
 
 - **Connected Domains:** [Cognition & Truth](../catalog/en/03-cognition-and-truth.md), [Decision & Action](../catalog/en/06-decision-and-action.md)
-- **Works Included:** 9
+- **Works Included:** 11
 
 ## Real-World Context & How to Use This Path
 
@@ -65,7 +65,7 @@ Many bad conclusions do not come from bad data—they come from how human minds 
 
 ### Step 3B-1 · Nudge: The Final Edition
 
-- **Primary Work:** [Nudge: The Final Edition](https://readatlas.si/works/nudge/) — Richard H. Thaler, Cass R. Sunstein (Application)
+- **Primary Work:** [Nudge: The Final Edition](https://readatlas.si/works/nudge/) — Richard H. Thaler, Cass R. Sunstein (Introduction)
 - **Prerequisites:** No economics background required.
 - **Takeaway:** Shows how default options, anchoring, and information architecture steer choices, revealing how many “independent” conclusions are nudged by the environment around them.
 - **Connection & Pairing:** Once you see how environments nudge judgment, the next step is learning how to record your own reasoning and review it under uncertainty—continue with *Thinking in Bets*.
@@ -83,5 +83,5 @@ Many bad conclusions do not come from bad data—they come from how human minds 
 
 ## Further Inquiry: The Boundaries of Science & Knowledge
 
-- How science evolves and self-corrects: Start with Alan F. Chalmers’s *What Is This Thing Called Science?* (`understanding`) to survey induction, falsification, and paradigms, then read Thomas S. Kuhn’s *The Structure of Scientific Revolutions* (`deep`) to see how anomalies and scientific communities reshape consensus.
-- What counts as genuine knowledge: Turn to Richard Feldman’s *Epistemology* (`understanding`) to examine through philosophical counterexamples when perception, memory, and testimony actually justify belief.
+- **How science evolves and self-corrects:** Start with Alan F. Chalmers’s *What Is This Thing Called Science?* (`understanding`) to survey induction, falsification, and paradigms, then read Thomas S. Kuhn’s *The Structure of Scientific Revolutions* (`deep`) to see how anomalies and scientific communities reshape consensus.
+- **What counts as genuine knowledge:** Turn to Richard Feldman’s *Epistemology* (`understanding`) to examine through philosophical counterexamples when perception, memory, and testimony actually justify belief.

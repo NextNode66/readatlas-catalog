@@ -4,11 +4,11 @@
 
 - **Section:** Relations & Society
 - **Core Question:** How does society work, and how do power, institutions, and rules shape individual lives?
-- **Coverage:** 8 subfields · 10 entries (10 unique works)
+- **Coverage:** 8 subfields · 12 entries (12 unique works)
 
 Society, Institutions & Public Life places personal experience inside larger social structures, asking how power, law, institutions, and public discourse constrain or expand opportunity. Through sociology, political science, jurisprudence, international relations, and institutional economics, readers learn to decode the public rules behind private life.
 
-- **Connected Domains:** [Intimacy, Family & Parenting](09-intimacy-family-and-parenting.md), [History, Civilization & Culture](16-history-civilization-and-culture.md), [History, Civilization & Culture](16-history-civilization-and-culture.md)
+- **Connected Domains:** [Intimacy, Family & Parenting](09-intimacy-family-and-parenting.md), [History, Civilization & Culture](16-history-civilization-and-culture.md), [History, Civilization & Culture](16-history-civilization-and-culture.md), [Technology, Industry & Futures](15-technology-industry-and-futures.md), [Technology, Industry & Futures](15-technology-industry-and-futures.md)
 
 ---
 
@@ -104,6 +104,13 @@ Society, Institutions & Public Life places personal experience inside larger soc
 
 ## Institutional Economics
 
+### [Power and Progress: Our Thousand-Year Struggle Over Technology and Prosperity](https://readatlas.si/works/power-and-progress/)
+
+- **Authors:** Daron Acemoglu, Simon Johnson · **Depth:** Understanding
+- **Why Included:** Surveys a millennium of agriculture, industrialization, and automation to argue that shared gains depend on countervailing institutions rather than technology alone; pair with North while scrutinizing historical case selection, counterfactual claims, and policy stance.
+- **Verified Editions & Sources:**
+  - [English] [Power and Progress: Our Thousand-Year Struggle Over Technology and Prosperity](https://www.hachettebookgroup.com/titles/daron-acemoglu/power-and-progress/9781541702547/)
+
 ### [Institutions, Institutional Change and Economic Performance](https://readatlas.si/works/institutions-institutional-change-and-economic-performance/)
 
 - **Authors:** Douglass C. North · **Depth:** Deep Dive
@@ -122,3 +129,10 @@ Society, Institutions & Public Life places personal experience inside larger soc
 - **Why Included:** Examines American broadcast television to argue that media form constrains what arguments news, politics, and education can sustain—a sharp lens for comparing television with today’s platforms.
 - **Verified Editions & Sources:**
   - [English] [Amusing Ourselves to Death: Public Discourse in the Age of Show Business](https://www.penguinrandomhouse.com/books/297276/amusing-ourselves-to-death-by-neil-postman/9780143036531/)
+
+### [The Age of Surveillance Capitalism: The Fight for a Human Future at the New Frontier of Power](https://readatlas.si/works/the-age-of-surveillance-capitalism/)
+
+- **Authors:** Shoshana Zuboff · **Depth:** Deep Dive
+- **Why Included:** Analyzes how major digital platforms extract behavioral data to build prediction markets, contrasting usefully with Postman’s broadcast-era media critique; readers should examine scholarly debates over its claims of behavioral-modification power and historical discontinuity.
+- **Verified Editions & Sources:**
+  - [English] [The Age of Surveillance Capitalism: The Fight for a Human Future at the New Frontier of Power](https://www.hachettebookgroup.com/titles/shoshana-zuboff/the-age-of-surveillance-capitalism/9781610395694/)

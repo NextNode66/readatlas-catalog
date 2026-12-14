@@ -4,7 +4,7 @@
 
 - **Section:** Relations & Society
 - **Core Question:** How do we build intimate bonds, sustain a family, and raise the next generation?
-- **Coverage:** 7 subfields · 10 entries (10 unique works)
+- **Coverage:** 7 subfields · 11 entries (11 unique works)
 
 Intimacy, Family & Parenting addresses our closest emotional ties, partnership, and intergenerational care. Combining attachment theory, child development, marriage research, and family systems thinking, it examines patterns inherited from family life as well as how broader social structures shape the household.
 
@@ -20,6 +20,13 @@ Intimacy, Family & Parenting addresses our closest emotional ties, partnership, 
 - **Why Included:** Synthesizes interdisciplinary research on attraction, interdependence, communication, conflict, and breakup—ideal after popular relationship books for separating empirical findings from folk wisdom.
 - **Verified Editions & Sources:**
   - [English] [Intimate Relationships](https://catalog.library.tamu.edu/Record/in00004173181/Details)
+
+### [Hold Me Tight: Seven Conversations for a Lifetime of Love](https://readatlas.si/works/hold-me-tight/)
+
+- **Authors:** Sue Johnson · **Depth:** Application
+- **Why Included:** Presents Emotionally Focused Therapy (co-developed early on by Sue Johnson and Leslie Greenberg) through seven attachment-oriented partner conversations; pair with Gottman’s observational research and distinguish self-guided reading from formal couples therapy or group workshops.
+- **Verified Editions & Sources:**
+  - [English] [Hold Me Tight: Seven Conversations for a Lifetime of Love](https://www.hachettebookgroup.com/titles/dr-sue-johnson/hold-me-tight/9780316113007/)
 
 
 ---

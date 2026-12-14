@@ -4,11 +4,11 @@
 
 - **Section:** Personal Capability
 - **Core Question:** How do we make better choices and act wisely under uncertainty?
-- **Coverage:** 7 subfields · 11 entries (11 unique works)
+- **Coverage:** 7 subfields · 12 entries (12 unique works)
 
 Decision & Action examines how people weigh options and act when information is incomplete, resources are scarce, and outcomes remain uncertain. From decision analysis and game theory to behavioral biases, systems thinking, and risk management, this domain helps replace snap judgments with clear trade-offs and feedback awareness.
 
-- **Connected Domains:** [Wealth, Economics & Resources](12-wealth-economics-resources.md), [Self & Personality](02-self-and-personality.md), [Daily Life & Personal Governance](13-daily-life-personal-governance.md)
+- **Connected Domains:** [Wealth, Economics & Resources](12-wealth-economics-resources.md), [Self & Personality](02-self-and-personality.md), [Daily Life & Personal Governance](13-daily-life-personal-governance.md), [Wealth, Economics & Resources](12-wealth-economics-resources.md)
 
 ---
 
@@ -101,6 +101,13 @@ Decision & Action examines how people weigh options and act when information is 
 - **Why Included:** Traces how probability, insurance, and portfolio theory taught humanity to measure and transfer risk—ideal for building a conceptual map before diving into technical manuals.
 - **Verified Editions & Sources:**
   - [English] [Against the Gods: The Remarkable Story of Risk](https://www.wiley.com/en-us/shop/general-finance-investments/against-the-gods-the-remarkable-story-of-risk-p-9780471295631)
+
+### [The Black Swan: The Impact of the Highly Improbable](https://readatlas.si/works/the-black-swan/)
+
+- **Authors:** Nassim Nicholas Taleb · **Depth:** Understanding
+- **Why Included:** Distinguishes mild Gaussian uncertainty from heavy-tailed regimes (power-law distributions are one prominent class, though extreme events do not all follow a single distribution) and exposes narrative fallacy and model blind spots (2nd ed.); read alongside Against the Gods while separating mathematical limits of standard risk models from the author’s broader philosophical polemic.
+- **Verified Editions & Sources:**
+  - [English] [The Black Swan: The Impact of the Highly Improbable](https://www.penguinrandomhouse.com/books/176226/the-black-swan-second-edition-by-nassim-nicholas-taleb/) (2nd ed.)
 
 
 ---

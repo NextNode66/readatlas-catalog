@@ -4,11 +4,11 @@
 
 - **Section:** Personal Capability
 - **Core Question:** How do we learn effectively and build lasting capability?
-- **Coverage:** 7 subfields · 9 entries (9 unique works)
+- **Coverage:** 7 subfields · 12 entries (12 unique works)
 
 Learning & Growth focuses on how the brain encodes memory, acquires complex skills, and sustains attention over time. Drawing on learning science, educational research, metacognition, and habit mechanisms, it helps readers move beyond unproductive effort and build durable methods for self-calibration.
 
-- **Connected Domains:** [Intimacy, Family & Parenting](09-intimacy-family-and-parenting.md)
+- **Connected Domains:** [Intimacy, Family & Parenting](09-intimacy-family-and-parenting.md), [Self & Personality](02-self-and-personality.md)
 
 ---
 
@@ -78,10 +78,24 @@ Learning & Growth focuses on how the brain encodes memory, acquires complex skil
 - **Verified Editions & Sources:**
   - [English] [Make It Stick: The Science of Successful Learning](https://www.degruyterbrill.com/document/doi/10.4159/9780674419377/html)
 
+### [How to Read a Book: The Classic Guide to Intelligent Reading](https://readatlas.si/works/how-to-read-a-book/)
+
+- **Authors:** Mortimer J. Adler, Charles Van Doren · **Depth:** Application
+- **Why Included:** Updated by Mortimer Adler and Charles Van Doren to lay out four progressive levels—elementary, inspectional, analytical, and syntopical reading—equipping readers to map arguments and compare multiple books around one question rather than reading passively front-to-back.
+- **Verified Editions & Sources:**
+  - [English] [How to Read a Book: The Classic Guide to Intelligent Reading](https://www.simonandschuster.com/books/How-to-Read-a-Book/Mortimer-J-Adler/9781476790152) (Revised ed.)
+
 
 ---
 
 ## Deliberate Practice
+
+### [Range: Why Generalists Triumph in a Specialized World](https://readatlas.si/works/range/)
+
+- **Authors:** David Epstein · **Depth:** Understanding
+- **Why Included:** Contrasts kind learning environments (clear rules and immediate feedback) with wicked ones where late specialization and cross-domain transfer help; pair with Peak to test how feedback differs by field while keeping sample-selection bias and causal limits in view.
+- **Verified Editions & Sources:**
+  - [English] [Range: Why Generalists Triumph in a Specialized World](https://www.penguinrandomhouse.com/books/550188/range-by-david-epstein/)
 
 ### [Peak: Secrets from the New Science of Expertise](https://readatlas.si/works/peak/)
 
@@ -94,6 +108,13 @@ Learning & Growth focuses on how the brain encodes memory, acquires complex skil
 ---
 
 ## Habit Formation
+
+### [Good Habits, Bad Habits: The Science of Making Positive Changes That Stick](https://readatlas.si/works/good-habits-bad-habits/)
+
+- **Authors:** Wendy Wood · **Depth:** Understanding
+- **Why Included:** Supplies the empirical psychology behind context-cue associations, friction, and reward timing alongside Atomic Habits, clarifying how much daily action runs on habit rather than motivation and where habit intervention alone stops short of complex skill growth.
+- **Verified Editions & Sources:**
+  - [English] [Good Habits, Bad Habits: The Science of Making Positive Changes That Stick](https://www.panmacmillan.com/authors/wendy-wood/good-habits-bad-habits/9781035042135)
 
 ### [Atomic Habits](https://readatlas.si/works/atomic-habits/)
 

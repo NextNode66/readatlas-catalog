@@ -4,7 +4,7 @@
 
 - **所属板块:** 生存、资源与创造价值
 - **核心问题:** 如何处理日常生活中会遇到的现实问题？
-- **规模:** 9 个细分方向 · 13 条收录（13 部独立作品）
+- **规模:** 9 个细分方向 · 14 条收录（14 部独立作品）
 
 日常生活与个人治理聚焦那些看似琐碎、却直接决定生活秩序与安全感的现实事务。它涵盖消费判断、日常法律常识、饮食与居住、数字素养、信息安全与应急管理，把专业知识转译成普通人每天用得上的生活规则。
 
@@ -114,6 +114,14 @@
 ---
 
 ## 数字素养
+
+### [《算法霸权：数学杀伤性武器的威胁》](https://readatlas.si/zh/works/weapons-of-math-destruction/)
+
+- **作者：** Cathy O'Neil · **深度：** 理解
+- **入选理由：** 围绕不透明性、规模与伤害三项特征及偏差自我强化的反馈循环，分析信用、求职与公共评估等日常算法系统如何制造盲区，适合与事实核查训练材料并读。
+- **版本与来源：**
+  - [中文] [算法霸权：数学杀伤性武器的威胁](https://book.douban.com/subject/30295861/)
+  - [英文] [Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy](https://www.penguinrandomhouse.com/books/241363/weapons-of-math-destruction-by-cathy-oneil/)
 
 ### [《Web Literacy for Student Fact-Checkers》](https://readatlas.si/zh/works/web-literacy-for-student-fact-checkers/)
 

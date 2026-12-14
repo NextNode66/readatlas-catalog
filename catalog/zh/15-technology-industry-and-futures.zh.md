@@ -4,9 +4,11 @@
 
 - **所属板块:** 理解世界、文明与人生
 - **核心问题:** 技术如何改变人类？未来社会可能走向哪里？
-- **规模:** 8 个细分方向 · 16 条收录（16 部独立作品）
+- **规模:** 8 个细分方向 · 19 条收录（19 部独立作品）
 
 技术、产业与未来追踪计算、人工智能、能源与生物工程如何重塑生产方式与人类生活边界。它连接工程原理、产业演进与技术哲学，帮助读者在技术快速迭代时保持清醒，既看懂原理和机会，也思考潜在风险与伦理约束。
+
+- **跨领域关联:** [社会、制度与公共生活](10-society-institutions-public-life.zh.md)、[社会、制度与公共生活](10-society-institutions-public-life.zh.md)
 
 ---
 
@@ -32,6 +34,14 @@
 ---
 
 ## 人工智能
+
+### [《共智时代：如何与AI共生共存》](https://readatlas.si/zh/works/co-intelligence/)
+
+- **作者：** Ethan Mollick · **深度：** 入门
+- **入选理由：** 从生成式 AI 早期发展阶段的实证使用出发，概括任务能力凹凸不平的“锯齿状前沿”与人机协作核查原则，适合普通读者形成操作边界感，阅读时需留意具体模型案例的时效性。
+- **版本与来源：**
+  - [中文] [共智时代：如何与AI共生共存](https://book.douban.com/subject/37281083/)
+  - [英文] [Co-Intelligence: Living and Working with AI](https://www.penguinrandomhouse.com/books/741805/co-intelligence-by-ethan-mollick/)
 
 ### [《AI新生：破解人机共存密码》](https://readatlas.si/zh/works/human-compatible/)
 
@@ -142,6 +152,14 @@
   - [中文] [集装箱改变世界（修订版）](https://book.douban.com/subject/2354988/)
   - [英文] [The Box: How the Shipping Container Made the World Smaller and the World Economy Bigger](https://press.princeton.edu/books/paperback/9780691170817/the-box)
 
+### [《權力與進步：科技變革與共享繁榮之間的千年辯證》](https://readatlas.si/zh/works/power-and-progress/)
+
+- **作者：** Daron Acemoglu、Simon Johnson · **深度：** 理解
+- **入选理由：** 比较历史上的机械化与产业集中案例，讨论自动化究竟何时增强劳动者能力、何时主要替代人力（中文当前收录台版译本）。可与《技术革命与金融资本》对照阅读，观察制度议价与金融周期两种解释视角。
+- **版本与来源：**
+  - [中文] [權力與進步：科技變革與共享繁榮之間的千年辯證](https://book.douban.com/subject/36663547/)
+  - [英文] [Power and Progress: Our Thousand-Year Struggle Over Technology and Prosperity](https://www.hachettebookgroup.com/titles/daron-acemoglu/power-and-progress/9781541702547/)
+
 ### [《丰田生产方式》](https://readatlas.si/zh/works/toyota-production-system/)
 
 - **作者：** 大野耐一 · **深度：** 应用
@@ -216,3 +234,11 @@
 - **版本与来源：**
   - [中文] [技术的本质](https://book.douban.com/subject/30234043/)
   - [英文] [The Nature of Technology](https://www.simonandschuster.com/books/The-Nature-of-Technology/W-Brian-Arthur/9781416544067)
+
+### [《監控資本主義時代（套書）》](https://readatlas.si/zh/works/the-age-of-surveillance-capitalism/)
+
+- **作者：** Shoshana Zuboff · **深度：** 深入
+- **入选理由：** 把技术哲学推向数据抽取、预测市场与行为干预基础设施的权力分析（中文版收录时报出版繁体套书），适合读完信息安全入门后研读，同时参照学界对其理论泛化程度的批评。
+- **版本与来源：**
+  - [中文] [監控資本主義時代（套書）](https://www.cite.com.tw/book?id=85576)（時報出版繁體中文上下冊套書（城邦讀書花園書店條目））
+  - [英文] [The Age of Surveillance Capitalism: The Fight for a Human Future at the New Frontier of Power](https://www.hachettebookgroup.com/titles/shoshana-zuboff/the-age-of-surveillance-capitalism/9781610395694/)

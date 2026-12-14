@@ -4,7 +4,7 @@
 
 - **所属板块:** 认识自己与生命
 - **核心问题:** 身体如何运作？如何保持健康？
-- **规模:** 8 个细分方向 · 12 条收录（12 部独立作品）
+- **规模:** 8 个细分方向 · 14 条收录（14 部独立作品）
 
 生命与身体研究人作为生物有机体如何维持运转、修复损伤与经历衰老。从细胞和遗传机制到饮食、睡眠、运动与临床医学，这些知识决定了我们如何理解身体的信号、预防疾病并在日常中做出稳妥的健康选择。
 
@@ -35,6 +35,14 @@
   - [中文] [人体简史：你的身体30亿岁了](https://book.douban.com/subject/35041685/)
   - [英文] [The Body: A Guide for Occupants](https://www.penguinrandomhouseretail.com/book/?isbn=9780593106297)
 
+### [《斑马为什么不得胃溃疡》](https://readatlas.si/zh/works/why-zebras-dont-get-ulcers/)
+
+- **作者：** Robert M. Sapolsky · **深度：** 理解
+- **入选理由：** 用神经内分泌与生理稳态解释短期应激反应与长期心理社会压力对心血管、代谢、消化及免疫系统的复杂影响（英文为第3版）。阅读时需留意皮质醇在慢性压力中未必持续线性升高，区分动物研究外推与人体临床证据，避免把胃溃疡简单归因于心理压力。
+- **版本与来源：**
+  - [中文] [斑马为什么不得胃溃疡](https://book.douban.com/subject/4847294/)
+  - [英文] [Why Zebras Don't Get Ulcers](https://us.macmillan.com/books/9780805073690/whyzebrasdontgetulcers/)（第3版）
+
 ### [《醫用生理學（第11版）》](https://readatlas.si/zh/works/textbook-of-medical-physiology/)
 
 - **作者：** Arthur C. Guyton、John E. Hall · **深度：** 深入
@@ -55,6 +63,14 @@
 - **版本与来源：**
   - [中文] [医生的修炼：在不完美中探索行医的真相](https://book.douban.com/subject/26579966/)
   - [英文] [Complications: A Surgeon's Notes on an Imperfect Science](https://us.macmillan.com/books/9781429972109/complications/)
+
+### [《众病之王：癌症传》](https://readatlas.si/zh/works/the-emperor-of-all-maladies/)
+
+- **作者：** Siddhartha Mukherjee · **深度：** 理解
+- **入选理由：** 从肿瘤病理、外科试错、临床试验到靶向研究追踪现代医学的演进，帮助读者看懂诊疗共识如何经长期试错与争论形成。2013 年中信中文版译自较早版本，未包含 2025 年英文更新版新增的四章内容。
+- **版本与来源：**
+  - [中文] [众病之王：癌症传](https://book.douban.com/subject/20507206/)（中信出版社 2013 年版（原著 2025 年增订前译本））
+  - [英文] [The Emperor of All Maladies: A Biography of Cancer](https://www.simonandschuster.com/books/The-Emperor-of-All-Maladies/Siddhartha-Mukherjee/9781668047033)（2025 年英文更新版（新增四章））
 
 
 ---

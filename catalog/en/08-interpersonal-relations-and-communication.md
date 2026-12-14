@@ -4,7 +4,7 @@
 
 - **Section:** Relations & Society
 - **Core Question:** How do we understand others, build trust, and collaborate across differences?
-- **Coverage:** 7 subfields · 10 entries (10 unique works)
+- **Coverage:** 7 subfields · 11 entries (11 unique works)
 
 Interpersonal Relations & Communication looks at how people navigate cooperation, disagreement, and shared spaces while respecting boundaries. From social psychology and nonviolent communication to negotiation, conflict resolution, and group dynamics, these fields illuminate hidden tensions and support constructive agreement.
 
@@ -39,6 +39,13 @@ Interpersonal Relations & Communication looks at how people navigate cooperation
 - **Why Included:** Separates tough talks into “what happened,” feelings, and identity conversations, offering exercises to surface each side’s view and joint contribution before a stalled conversation.
 - **Verified Editions & Sources:**
   - [English] [Difficult Conversations: How to Discuss What Matters Most](https://www.penguin.co.uk/books/24713/difficult-conversations-by-heen-bruce-pattondouglas-stonesheila/9780670921348)
+
+### [Adult Children of Emotionally Immature Parents: How to Heal from Distant, Rejecting, or Self-Involved Parents](https://readatlas.si/works/adult-children-of-emotionally-immature-parents/)
+
+- **Authors:** Lindsay C. Gibson · **Depth:** Application
+- **Why Included:** Draws on clinical observation to describe four recurring parental interaction styles and practical boundary-setting steps for adult children; treat the typology as a self-help and clinical-experience heuristic rather than a diagnostic standard, and account for cultural differences in intergenerational financial dependence and caregiving duties.
+- **Verified Editions & Sources:**
+  - [English] [Adult Children of Emotionally Immature Parents: How to Heal from Distant, Rejecting, or Self-Involved Parents](https://www.newharbinger.com/9781626251700/adult-children-of-emotionally-immature-parents/)
 
 
 ---

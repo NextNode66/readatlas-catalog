@@ -4,7 +4,7 @@
 
 - **Section:** Personal Capability
 - **Core Question:** How do new ideas emerge and travel clearly to other minds?
-- **Coverage:** 8 subfields · 11 entries (11 unique works)
+- **Coverage:** 8 subfields · 12 entries (12 unique works)
 
 Creativity & Expression explores how original ideas grow out of experience and reach others through language, narrative, or visual design. Covering nonfiction craft, classical rhetoric, media studies, design thinking, and narratology, it serves both creative practice and the everyday discipline of making complex ideas clear.
 
@@ -30,6 +30,13 @@ Creativity & Expression explores how original ideas grow out of experience and r
 - **Why Included:** Uses concrete examples to practice cutting clutter, sustaining voice, and shaping openings and endings—best read alongside a draft interview, memoir, or explanatory piece.
 - **Verified Editions & Sources:**
   - [English] [On Writing Well: The Classic Guide to Writing Nonfiction](https://libcat.uthsc.edu/cgi-bin/koha/opac-detail.pl?biblionumber=34532)
+
+### [How to Take Smart Notes](https://readatlas.si/works/how-to-take-smart-notes/)
+
+- **Authors:** Sönke Ahrens · **Depth:** Application
+- **Why Included:** Explains Niklas Luhmann’s Zettelkasten workflow of turning reading notes into atomic, connected drafts so writing topics grow out of sustained accumulation; distinguish this note-linking production workflow from cognitive-science memory methods like retrieval practice.
+- **Verified Editions & Sources:**
+  - [English] [How to Take Smart Notes](https://www.soenkeahrens.de/en/takesmartnotes)
 
 
 ---

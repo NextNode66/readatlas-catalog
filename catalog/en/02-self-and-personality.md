@@ -4,11 +4,11 @@
 
 - **Section:** Self & Life
 - **Core Question:** Who am I, and where do individual differences in behavior come from?
-- **Coverage:** 6 subfields · 11 entries (11 unique works)
+- **Coverage:** 6 subfields · 12 entries (12 unique works)
 
 Self & Personality explores who we are and why individuals think, feel, and act differently. Bridging personality traits, lifespan development, intrinsic motivation, and behavioral science, it helps readers recognize enduring dispositions, habitual patterns, and how much of our behavior is shaped by context.
 
-- **Connected Domains:** [Decision & Action](06-decision-and-action.md)
+- **Connected Domains:** [Decision & Action](06-decision-and-action.md), [Learning & Growth](05-learning-and-growth.md)
 
 ---
 
@@ -89,6 +89,13 @@ Self & Personality explores who we are and why individuals think, feel, and act 
 ---
 
 ## Behavioral Science
+
+### [Good Habits, Bad Habits: The Science of Making Positive Changes That Stick](https://readatlas.si/works/good-habits-bad-habits/)
+
+- **Authors:** Wendy Wood · **Depth:** Understanding
+- **Why Included:** Draws on experimental research into automaticity and context cues to show why conscious willpower routinely loses to stable situational habits, complementing policy-oriented choice architecture in Nudge by focusing on self-directed environment design.
+- **Verified Editions & Sources:**
+  - [English] [Good Habits, Bad Habits: The Science of Making Positive Changes That Stick](https://www.panmacmillan.com/authors/wendy-wood/good-habits-bad-habits/9781035042135)
 
 ### [Nudge: The Final Edition](https://readatlas.si/works/nudge/)
 

@@ -5,7 +5,7 @@
 > **Core Question:** When someone close to us dies, how do we navigate the sudden collapse of everyday life, unpredictable waves of emotion, and real-world duties around end-of-life care, mourning, and going on living?
 
 - **Connected Domains:** [Time, Life Stages & Death](../catalog/en/18-time-life-stages-and-death.md), [Emotions & Mental Life](../catalog/en/04-emotions-and-mental-life.md), [Meaning, Values & Ethics](../catalog/en/17-meaning-values-and-ethics.md)
-- **Works Included:** 11
+- **Works Included:** 13
 
 ## Real-World Context & How to Use This Path
 
@@ -101,4 +101,4 @@ If a loss is unfolding right now or just happened, and you keep replaying medica
 
 ## Further Inquiry: Philosophy & Ongoing Responsibility
 
-- Facing freedom, finitude, and duty to others: Turn to *Meaning, Values & Ethics* with Simone de Beauvoir’s *The Ethics of Ambiguity* (`deep`) to explore how personal choices intertwine with other people’s freedom and vulnerability, or read Marcus Aurelius’s *Meditations* (`understanding`) for Stoic reflections on passing time and what remains within our agency.
+- **Facing freedom, finitude, and duty to others:** Turn to *Meaning, Values & Ethics* with Simone de Beauvoir’s *The Ethics of Ambiguity* (`deep`) to explore how personal choices intertwine with other people’s freedom and vulnerability, or read Marcus Aurelius’s *Meditations* (`understanding`) for Stoic reflections on passing time and what remains within our agency.

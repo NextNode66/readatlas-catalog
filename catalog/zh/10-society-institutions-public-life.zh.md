@@ -4,11 +4,11 @@
 
 - **所属板块:** 建立关系与共同生活
 - **核心问题:** 社会如何运行？权力、制度和规则如何影响个人？
-- **规模:** 8 个细分方向 · 11 条收录（11 部独立作品）
+- **规模:** 8 个细分方向 · 13 条收录（13 部独立作品）
 
 社会、制度与公共生活把个人处境放回更大的社会结构中观察，研究权力、法律、制度与舆论如何塑造每个人的机会与约束。通过社会学、政治学、法学、国际关系与制度经济学，读者能看懂个体经验背后的公共规则。
 
-- **跨领域关联:** [亲密关系、家庭与养育](09-intimacy-family-and-parenting.zh.md)、[历史、文明与文化](16-history-civilization-and-culture.zh.md)、[历史、文明与文化](16-history-civilization-and-culture.zh.md)
+- **跨领域关联:** [亲密关系、家庭与养育](09-intimacy-family-and-parenting.zh.md)、[历史、文明与文化](16-history-civilization-and-culture.zh.md)、[历史、文明与文化](16-history-civilization-and-culture.zh.md)、[技术、产业与未来](15-technology-industry-and-futures.zh.md)、[技术、产业与未来](15-technology-industry-and-futures.zh.md)
 
 ---
 
@@ -118,6 +118,14 @@
 
 ## 制度经济学
 
+### [《權力與進步：科技變革與共享繁榮之間的千年辯證》](https://readatlas.si/zh/works/power-and-progress/)
+
+- **作者：** Daron Acemoglu、Simon Johnson · **深度：** 理解
+- **入选理由：** 从千年农业、工业与数字技术史切入，论述技术变迁为何不会自动带来普惠分配，而取决于制度制衡与议价权力（中文当前收录台版译本）。适合与诺斯的制度分析并读，同时留意其历史案例选择、反事实推断及政策立场限制。
+- **版本与来源：**
+  - [中文] [權力與進步：科技變革與共享繁榮之間的千年辯證](https://book.douban.com/subject/36663547/)
+  - [英文] [Power and Progress: Our Thousand-Year Struggle Over Technology and Prosperity](https://www.hachettebookgroup.com/titles/daron-acemoglu/power-and-progress/9781541702547/)
+
 ### [《制度、制度变迁与经济绩效》](https://readatlas.si/zh/works/institutions-institutional-change-and-economic-performance/)
 
 - **作者：** 道格拉斯·C. 诺斯 · **深度：** 深入
@@ -138,3 +146,11 @@
 - **版本与来源：**
   - [中文] [娱乐至死](https://book.douban.com/subject/26319730/)
   - [英文] [Amusing Ourselves to Death: Public Discourse in the Age of Show Business](https://www.penguinrandomhouse.com/books/297276/amusing-ourselves-to-death-by-neil-postman/9780143036531/)
+
+### [《監控資本主義時代（套書）》](https://readatlas.si/zh/works/the-age-of-surveillance-capitalism/)
+
+- **作者：** Shoshana Zuboff · **深度：** 深入
+- **入选理由：** 剖析数字平台如何提取“行为剩余”并建立预测与交易市场，可与波兹曼的广播电视媒介研究对照（中文版收录时报出版繁体套书）。需结合学界对其“行为控制效力”与历史连续性争议批判阅读。
+- **版本与来源：**
+  - [中文] [監控資本主義時代（套書）](https://www.cite.com.tw/book?id=85576)（時報出版繁體中文上下冊套書（城邦讀書花園書店條目））
+  - [英文] [The Age of Surveillance Capitalism: The Fight for a Human Future at the New Frontier of Power](https://www.hachettebookgroup.com/titles/shoshana-zuboff/the-age-of-surveillance-capitalism/9781610395694/)
